@@ -3,8 +3,8 @@
   "id": "6414092",
   "title": "中和華順街電梯華廈",
   "link": "https://rent.591.com.tw/6414092",
-  "price": 31000,
-  "priceText": "31,000 元/月",
+  "price": 33000,
+  "priceText": "33,000 元/月",
   "spec": "整層住家3房2廳42.8坪14F/14F",
   "address": "壽德新村丙區板橋區-華順街",
   "distance": "距民德路口596公尺",
@@ -16,16 +16,20 @@
    "隨時可遷入",
    "可開伙"
   ],
-  "img": "https://img2.591.com.tw/house/2018/05/29/152756210113941601.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2018/05/29/152756210113941601.jpg!510x400.jpg",
   "group": "板橋",
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-02",
     "price": 31000
+   },
+   {
+    "date": "2026-12-04",
+    "price": 33000
    }
   ]
  },
@@ -44,12 +48,12 @@
    "拎包入住",
    "可開伙"
   ],
-  "img": "https://img2.591.com.tw/house/2020/12/29/160921390205921905.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2020/12/29/160921390205921905.jpg!510x400.jpg",
   "group": "永和",
   "social": false,
   "source": "永和-可租補",
   "firstSeen": "2026-11-26",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-26",
@@ -74,16 +78,46 @@
    "可報稅",
    "拎包入住"
   ],
-  "img": "https://img1.591.com.tw/house/2026/11/29/179593627887645905.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/11/29/179593627887645905.jpg!510x400.jpg",
   "group": "大同",
   "social": false,
   "source": "大同-可租補",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-01",
     "price": 37000
+   }
+  ]
+ },
+ "20705128": {
+  "id": "20705128",
+  "title": "可租補，府中小透天，2+1房，獨棟生活，頂樓BBQ🍖",
+  "link": "https://rent.591.com.tw/20705128",
+  "price": 35000,
+  "priceText": "35,000 元/月",
+  "spec": "整層住家3房2廳25.4坪3F/4F",
+  "address": "板橋區-館前東路",
+  "distance": "距府中捷運站387公尺",
+  "tags": [
+   "近捷運",
+   "新上架",
+   "租金補貼",
+   "可報稅",
+   "隨時可遷入",
+   "可開伙"
+  ],
+  "img": "https://img1.591.com.tw/house/2025/11/17/176337399735309601.jpg!510x400.jpg",
+  "group": "板橋",
+  "social": false,
+  "source": "板橋-可租補",
+  "firstSeen": "2026-12-04",
+  "lastSeen": "2026-12-04",
+  "priceHistory": [
+   {
+    "date": "2026-12-04",
+    "price": 35000
    }
   ]
  },
@@ -104,12 +138,12 @@
    "可報稅",
    "近商圈"
   ],
-  "img": "https://img1.591.com.tw/house/2026/05/15/177883430338582107.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/05/15/177883430338582107.jpg!510x400.jpg",
   "group": "板橋",
   "social": true,
   "source": "板橋-可租補",
   "firstSeen": "2026-07-22",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-07-22",
@@ -140,7 +174,7 @@
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-30",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-30",
@@ -170,7 +204,7 @@
   "social": false,
   "source": "新莊-可租補",
   "firstSeen": "2026-11-28",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-28",
@@ -195,12 +229,12 @@
    "可報稅",
    "隨時可遷入"
   ],
-  "img": "https://img2.591.com.tw/house/2026/11/03/179369458709840708.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2026/11/03/179369458709840708.jpg!510x400.jpg",
   "group": "新莊",
   "social": true,
   "source": "新莊-可租補",
   "firstSeen": "2026-10-25",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-10-25",
@@ -234,7 +268,7 @@
   "social": true,
   "source": "新莊-社會住宅",
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-03",
@@ -259,12 +293,12 @@
    "可報稅",
    "近商圈"
   ],
-  "img": "https://img1.591.com.tw/house/2026/11/30/179601066570110706.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/11/30/179601066570110706.jpg!510x400.jpg",
   "group": "板橋",
   "social": true,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-13",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-13",
@@ -312,12 +346,12 @@
    "可開伙",
    "可養寵物"
   ],
-  "img": "https://img2.591.com.tw/house/2026/10/13/179186177036993602.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2026/10/13/179186177036993602.jpg!510x400.jpg",
   "group": "永和",
   "social": false,
   "source": "永和-可租補",
   "firstSeen": "2026-10-13",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-10-13",
@@ -344,7 +378,6 @@
   "distance": "距龍山寺680公尺",
   "tags": [
    "近捷運",
-   "新上架",
    "免服務費",
    "社會住宅",
    "隨時可遷入",
@@ -355,7 +388,7 @@
   "social": true,
   "source": "萬華-社會住宅",
   "firstSeen": "2026-10-17",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-10-17",
@@ -384,7 +417,7 @@
   "social": true,
   "source": "板橋-社會住宅",
   "firstSeen": "2026-10-21",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-10-21",
@@ -414,7 +447,7 @@
   "social": true,
   "source": "新莊-社會住宅",
   "firstSeen": "2026-11-24",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-24",
@@ -444,7 +477,7 @@
   "social": false,
   "source": "永和-可租補",
   "firstSeen": "2026-11-20",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-20",
@@ -460,8 +493,8 @@
   "id": "22234751",
   "title": "【永和靜巷好房】一橋直達北市！環狀線/中蘆線雙捷運，通勤便利",
   "link": "https://rent.591.com.tw/22234751",
-  "price": 30000,
-  "priceText": "30,000 元/月",
+  "price": 28000,
+  "priceText": "28,000 元/月",
   "spec": "整層住家3房2廳21.9坪4F/4F",
   "address": "永和區-中正路2巷3弄",
   "distance": "距景平380公尺",
@@ -471,58 +504,20 @@
    "隨時可遷入",
    "可開伙"
   ],
-  "img": "https://img1.591.com.tw/house/2026/10/26/179298671040363909.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/10/26/179298671040363909.jpg!510x400.jpg",
   "group": "永和",
   "social": false,
   "source": "永和-可租補",
   "firstSeen": "2026-11-25",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-25",
     "price": 30000
-   }
-  ]
- },
- "22242368": {
-  "id": "22242368",
-  "title": "頂溪捷運站時尚宅可租補",
-  "link": "https://rent.591.com.tw/22242368",
-  "price": 24000,
-  "priceText": "24,000 元/月",
-  "spec": "整層住家3房2廳33坪1F~5F/5F",
-  "address": "永和區-新生路40巷1弄",
-  "distance": "距頂溪737公尺",
-  "tags": [
-   "近捷運",
-   "租金補貼",
-   "可報稅",
-   "拎包入住",
-   "近商圈",
-   "隨時可遷入"
-  ],
-  "img": "https://img2.591.com.tw/house/2026/09/19/178979679641542403.jpg!510x400.jpg",
-  "group": "永和",
-  "social": false,
-  "source": "永和-可租補",
-  "firstSeen": "2026-10-31",
-  "lastSeen": "2026-12-02",
-  "priceHistory": [
+   },
    {
-    "date": "2026-10-31",
+    "date": "2026-12-04",
     "price": 28000
-   },
-   {
-    "date": "2026-11-20",
-    "price": 27000
-   },
-   {
-    "date": "2026-11-25",
-    "price": 26800
-   },
-   {
-    "date": "2026-12-02",
-    "price": 24000
    }
   ]
  },
@@ -536,19 +531,19 @@
   "address": "大同區-重慶北路三段236巷25弄",
   "distance": "距民族重慶路口234公尺",
   "tags": [
-   "新上架",
    "免服務費",
    "社會住宅",
    "可報稅",
    "近商圈",
-   "隨時可遷入"
+   "隨時可遷入",
+   "可開伙"
   ],
   "img": "https://img2.591.com.tw/house/2026/10/28/179319765221263302.jpg!510x400.jpg",
   "group": "大同",
   "social": true,
   "source": "大同-社會住宅",
   "firstSeen": "2026-10-29",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-10-29",
@@ -582,7 +577,7 @@
   "social": true,
   "source": "板橋-可租補",
   "firstSeen": "2026-10-31",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-10-31",
@@ -620,41 +615,11 @@
   "social": true,
   "source": "新莊-社會住宅",
   "firstSeen": "2026-11-27",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-27",
     "price": 23000
-   }
-  ]
- },
- "22275166": {
-  "id": "22275166",
-  "title": "溫馨學區整層宅(可申請政府租屋補貼)優選好屋",
-  "link": "https://rent.591.com.tw/22275166",
-  "price": 29500,
-  "priceText": "29,500 元/月",
-  "spec": "整層住家3房2廳20坪2F/4F",
-  "address": "板橋區-重慶路155巷",
-  "distance": "距府中捷運站600公尺",
-  "tags": [
-   "屋主直租",
-   "近捷運",
-   "租金補貼",
-   "拎包入住",
-   "近商圈",
-   "隨時可遷入"
-  ],
-  "img": "https://img1.591.com.tw/house/2023/07/14/168932061953046101.jpg!510x400.jpg",
-  "group": "板橋",
-  "social": false,
-  "source": "板橋-可租補",
-  "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-02",
-  "priceHistory": [
-   {
-    "date": "2026-12-01",
-    "price": 29500
    }
   ]
  },
@@ -675,58 +640,16 @@
    "可開伙",
    "可入籍"
   ],
-  "img": "https://img1.591.com.tw/house/2026/11/08/179412074421844507.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/11/08/179412074421844507.jpg!510x400.jpg",
   "group": "新莊",
   "social": false,
   "source": "新莊-可租補",
   "firstSeen": "2026-11-09",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-09",
     "price": 28000
-   }
-  ]
- },
- "22281123": {
-  "id": "22281123",
-  "title": "🔥北漂首選過橋即北市｜整層住家｜可租補可寵｜含垃圾代收",
-  "link": "https://rent.591.com.tw/22281123",
-  "price": 37000,
-  "priceText": "37,000 元/月",
-  "spec": "整層住家3房1廳26.3坪4F/4F",
-  "address": "板橋區-仁化街",
-  "distance": "距江子翠站531公尺",
-  "tags": [
-   "近捷運",
-   "租金補貼",
-   "可報稅",
-   "隨時可遷入",
-   "可開伙",
-   "可養寵物"
-  ],
-  "img": "https://img2.591.com.tw/house/2026/10/02/179093670673626100.jpg!510x400.jpg",
-  "group": "板橋",
-  "social": false,
-  "source": "板橋-可租補",
-  "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-02",
-  "priceHistory": [
-   {
-    "date": "2026-11-03",
-    "price": 38000
-   },
-   {
-    "date": "2026-11-04",
-    "price": 37000
-   },
-   {
-    "date": "2026-11-11",
-    "price": 36500
-   },
-   {
-    "date": "2026-11-17",
-    "price": 37000
    }
   ]
  },
@@ -752,7 +675,7 @@
   "social": true,
   "source": "萬華-可租補",
   "firstSeen": "2026-11-03",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-03",
@@ -769,70 +692,6 @@
    {
     "date": "2026-11-26",
     "price": 30000
-   }
-  ]
- },
- "22283469": {
-  "id": "22283469",
-  "title": "🎯免仲介費可租補｜後港商圈大三房｜生活機能佳｜近捷運丹鳳站",
-  "link": "https://rent.591.com.tw/22283469",
-  "price": 19990,
-  "priceText": "19,990 元/月",
-  "spec": "整層住家3房2廳34.2坪4F/5F",
-  "address": "新莊區-後港一路56巷20號",
-  "distance": "距丹鳳569公尺",
-  "tags": [
-   "近捷運",
-   "免服務費",
-   "社會住宅",
-   "租金補貼",
-   "隨時可遷入",
-   "可開伙"
-  ],
-  "img": "https://img2.591.com.tw/house/2025/11/04/176224709086010902.png!510x400.png",
-  "group": "新莊",
-  "social": true,
-  "source": "新莊-可租補",
-  "firstSeen": "2026-11-04",
-  "lastSeen": "2026-12-02",
-  "priceHistory": [
-   {
-    "date": "2026-11-04",
-    "price": 20000
-   },
-   {
-    "date": "2026-11-21",
-    "price": 19990
-   }
-  ]
- },
- "22284461": {
-  "id": "22284461",
-  "title": "重慶國中旁透天，整棟出租",
-  "link": "https://rent.591.com.tw/22284461",
-  "price": 70000,
-  "priceText": "70,000 元/月",
-  "spec": "其他3房3廳57.8坪整棟/3F",
-  "address": "板橋區-重慶路335號",
-  "distance": "距板橋後站601公尺",
-  "tags": [
-   "社會住宅",
-   "租金補貼",
-   "隨時可遷入",
-   "可開伙",
-   "可養寵物",
-   "免管理費"
-  ],
-  "img": "https://img1.591.com.tw/house/2026/09/06/178867707052317905.jpg!510x400.jpg",
-  "group": "板橋",
-  "social": true,
-  "source": "板橋-可租補",
-  "firstSeen": "2026-11-04",
-  "lastSeen": "2026-12-02",
-  "priceHistory": [
-   {
-    "date": "2026-11-04",
-    "price": 70000
    }
   ]
  },
@@ -853,12 +712,12 @@
    "隨時可遷入",
    "可開伙"
   ],
-  "img": "https://img1.591.com.tw/house/2026/11/04/179377095391642902.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/11/04/179377095391642902.jpg!510x400.jpg",
   "group": "板橋",
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-27",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-27",
@@ -883,12 +742,12 @@
    "有電梯",
    "隨時可遷入"
   ],
-  "img": "https://img2.591.com.tw/house/2025/11/14/176313452536675805.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2025/11/14/176313452536675805.jpg!510x400.jpg",
   "group": "中正",
   "social": true,
   "source": "中正-可租補",
   "firstSeen": "2026-11-04",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-04",
@@ -915,12 +774,12 @@
    "隨時可遷入",
    "可開伙"
   ],
-  "img": "https://img1.591.com.tw/house/2026/10/12/179178286547662008.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/10/12/179178286547662008.jpg!510x400.jpg",
   "group": "板橋",
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-05",
@@ -944,12 +803,12 @@
    "可開伙",
    "有車位"
   ],
-  "img": "https://img2.591.com.tw/house/2026/12/02/179614248570887906.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2026/12/02/179614248570887906.jpg!510x400.jpg",
   "group": "新莊",
   "social": false,
   "source": "新莊-可租補",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-05",
@@ -982,12 +841,12 @@
    "近商圈",
    "隨時可遷入"
   ],
-  "img": "https://img2.591.com.tw/house/2026/10/12/179178240094142900.png!510x400.png",
+  "img": "https://img1.591.com.tw/house/2026/10/12/179178240094142900.png!510x400.png",
   "group": "板橋",
   "social": true,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-05",
@@ -1020,7 +879,7 @@
   "social": false,
   "source": "新莊-可租補",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-05",
@@ -1032,29 +891,63 @@
   "id": "22294803",
   "title": "【住商嘉澤】迴龍漂亮美寓3樓3房",
   "link": "https://rent.591.com.tw/22294803",
-  "price": 28000,
-  "priceText": "28,000 元/月",
+  "price": 26000,
+  "priceText": "26,000 元/月",
   "spec": "整層住家3房2廳24.5坪3F/4F",
   "address": "新莊區-新生巷44弄",
   "distance": "距迴龍544公尺",
   "tags": [
+   "近捷運",
    "社會住宅",
+   "租金補貼",
    "可報稅",
    "隨時可遷入",
-   "可開伙",
-   "免管理費",
-   "可入籍"
+   "可開伙"
   ],
-  "img": "https://img2.591.com.tw/house/2026/11/05/179384843396396108.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2026/11/05/179384843396396108.jpg!510x400.jpg",
   "group": "新莊",
   "social": true,
-  "source": "新莊-社會住宅",
+  "source": "新莊-可租補",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-05",
     "price": 28000
+   },
+   {
+    "date": "2026-12-04",
+    "price": 26000
+   }
+  ]
+ },
+ "22295609": {
+  "id": "22295609",
+  "title": "可寵🐶報稅｜東門中正紀念堂💖電梯3房24管理優選好屋",
+  "link": "https://rent.591.com.tw/22295609",
+  "price": 60000,
+  "priceText": "60,000 元/月",
+  "spec": "整層住家3房2廳30坪3F/12F",
+  "address": "中正區-信義路一段",
+  "distance": "距中正紀念堂601公尺",
+  "tags": [
+   "近捷運",
+   "租金補貼",
+   "可報稅",
+   "拎包入住",
+   "近商圈",
+   "有電梯"
+  ],
+  "img": "https://img2.591.com.tw/house/2026/11/14/179461428101885903.jpg!510x400.jpg",
+  "group": "中正",
+  "social": false,
+  "source": "中正-可租補",
+  "firstSeen": "2026-12-04",
+  "lastSeen": "2026-12-04",
+  "priceHistory": [
+   {
+    "date": "2026-12-04",
+    "price": 60000
    }
   ]
  },
@@ -1075,12 +968,12 @@
    "隨時可遷入",
    "可開伙"
   ],
-  "img": "https://img1.591.com.tw/house/2026/11/05/179385816216055401.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/11/05/179385816216055401.jpg!510x400.jpg",
   "group": "新莊",
   "social": true,
   "source": "新莊-社會住宅",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-05",
@@ -1110,7 +1003,7 @@
   "social": true,
   "source": "板橋-社會住宅",
   "firstSeen": "2026-11-05",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-05",
@@ -1140,7 +1033,7 @@
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-06",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-06",
@@ -1170,7 +1063,7 @@
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-06",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-06",
@@ -1199,12 +1092,12 @@
    "可報稅",
    "有電梯"
   ],
-  "img": "https://img2.591.com.tw/house/2026/10/08/179146749713609005.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2026/10/08/179146749713609005.jpg!510x400.jpg",
   "group": "新莊",
   "social": true,
   "source": "新莊-可租補",
   "firstSeen": "2026-11-06",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-06",
@@ -1234,7 +1127,7 @@
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-06",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-06",
@@ -1259,12 +1152,12 @@
    "有電梯",
    "隨時可遷入"
   ],
-  "img": "https://img1.591.com.tw/house/2026/10/07/179133996522192203.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/10/07/179133996522192203.jpg!510x400.jpg",
   "group": "萬華",
   "social": false,
   "source": "萬華-可租補",
   "firstSeen": "2026-11-06",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-06",
@@ -1287,12 +1180,12 @@
    "隨時可遷入",
    "可開伙"
   ],
-  "img": "https://img1.591.com.tw/house/2026/07/29/178533830406642406.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/07/29/178533830406642406.jpg!510x400.jpg",
   "group": "板橋",
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-19",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-19",
@@ -1321,7 +1214,7 @@
   "social": true,
   "source": "永和-社會住宅",
   "firstSeen": "2026-11-07",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-07",
@@ -1330,34 +1223,6 @@
    {
     "date": "2026-11-16",
     "price": 26000
-   }
-  ]
- },
- "22305203": {
-  "id": "22305203",
-  "title": "🏠可租補/三面採光/全新整理/樹林火車站全新整理3房🏠",
-  "link": "https://rent.591.com.tw/22305203",
-  "price": 25000,
-  "priceText": "25,000 元/月",
-  "spec": "整層住家3房1廳21.4坪4F/4F",
-  "address": "板橋區-溪崑二街16巷",
-  "distance": "距崑崙里(沙崙街)212公尺",
-  "tags": [
-   "租金補貼",
-   "隨時可遷入",
-   "可開伙",
-   "免管理費"
-  ],
-  "img": "https://img1.591.com.tw/house/2026/11/06/179396308125184400.jpg!510x400.jpg",
-  "group": "板橋",
-  "social": false,
-  "source": "板橋-可租補",
-  "firstSeen": "2026-11-07",
-  "lastSeen": "2026-12-02",
-  "priceHistory": [
-   {
-    "date": "2026-11-07",
-    "price": 25000
    }
   ]
  },
@@ -1378,12 +1243,12 @@
    "拎包入住",
    "隨時可遷入"
   ],
-  "img": "https://img1.591.com.tw/house/2026/08/29/178798665799154703.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/08/29/178798665799154703.jpg!510x400.jpg",
   "group": "板橋",
   "social": true,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-07",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-07",
@@ -1413,7 +1278,7 @@
   "social": false,
   "source": "新莊-可租補",
   "firstSeen": "2026-11-07",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-07",
@@ -1443,7 +1308,7 @@
   "social": false,
   "source": "新莊-可租補",
   "firstSeen": "2026-11-15",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-15",
@@ -1473,7 +1338,7 @@
   "social": false,
   "source": "新莊-可租補",
   "firstSeen": "2026-11-07",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-07",
@@ -1503,7 +1368,7 @@
   "social": false,
   "source": "新莊-可租補",
   "firstSeen": "2026-11-12",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-12",
@@ -1533,7 +1398,7 @@
   "social": false,
   "source": "新莊-可租補",
   "firstSeen": "2026-11-07",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-07",
@@ -1558,12 +1423,12 @@
    "近商圈",
    "有電梯"
   ],
-  "img": "https://img2.591.com.tw/house/2026/11/07/179400839420238601.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2026/11/07/179400839420238601.jpg!510x400.jpg",
   "group": "新莊",
   "social": false,
   "source": "新莊-可租補",
   "firstSeen": "2026-11-15",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-15",
@@ -1588,12 +1453,12 @@
    "近商圈",
    "有電梯"
   ],
-  "img": "https://img2.591.com.tw/house/2026/10/17/179219803036974709.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2026/10/17/179219803036974709.jpg!510x400.jpg",
   "group": "新莊",
   "social": false,
   "source": "新莊-可租補",
   "firstSeen": "2026-11-07",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-07",
@@ -1618,12 +1483,12 @@
    "近商圈",
    "有電梯"
   ],
-  "img": "https://img2.591.com.tw/house/2026/10/16/179214679323121708.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2026/10/16/179214679323121708.jpg!510x400.jpg",
   "group": "新莊",
   "social": false,
   "source": "新莊-可租補",
   "firstSeen": "2026-11-07",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-07",
@@ -1648,12 +1513,12 @@
    "近商圈",
    "有電梯"
   ],
-  "img": "https://img1.591.com.tw/house/2026/10/16/179214679323121708.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/10/16/179214679323121708.jpg!510x400.jpg",
   "group": "新莊",
   "social": false,
   "source": "新莊-可租補",
   "firstSeen": "2026-11-07",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-07",
@@ -1678,12 +1543,12 @@
    "近商圈",
    "有電梯"
   ],
-  "img": "https://img1.591.com.tw/house/2026/10/16/179214694286654305.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/10/16/179214694286654305.jpg!510x400.jpg",
   "group": "新莊",
   "social": false,
   "source": "新莊-可租補",
   "firstSeen": "2026-11-07",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-07",
@@ -1713,7 +1578,7 @@
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-07",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-07",
@@ -1743,7 +1608,7 @@
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-07",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-07",
@@ -1768,12 +1633,12 @@
    "可報稅",
    "拎包入住"
   ],
-  "img": "https://img1.591.com.tw/house/2026/10/08/179143359113774005.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/10/08/179143359113774005.jpg!510x400.jpg",
   "group": "新莊",
   "social": true,
   "source": "新莊-可租補",
   "firstSeen": "2026-11-08",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-08",
@@ -1802,12 +1667,12 @@
    "可開伙",
    "有車位"
   ],
-  "img": "https://img1.591.com.tw/house/2026/11/07/179403875772604906.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/11/07/179403875772604906.jpg!510x400.jpg",
   "group": "新莊",
   "social": true,
   "source": "新莊-社會住宅",
   "firstSeen": "2026-11-08",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-08",
@@ -1834,7 +1699,7 @@
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-09",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-09",
@@ -1859,12 +1724,12 @@
    "近商圈",
    "隨時可遷入"
   ],
-  "img": "https://img2.591.com.tw/house/2026/10/05/179116828618468600.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2026/10/05/179116828618468600.jpg!510x400.jpg",
   "group": "板橋",
   "social": true,
   "source": "板橋-社會住宅",
   "firstSeen": "2026-11-09",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-09",
@@ -1894,7 +1759,7 @@
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-09",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-09",
@@ -1918,12 +1783,12 @@
    "社會住宅",
    "可開伙"
   ],
-  "img": "https://img1.591.com.tw/house/2026/11/09/179419347501205507.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/11/09/179419347501205507.jpg!510x400.jpg",
   "group": "板橋",
   "social": true,
   "source": "板橋-社會住宅",
   "firstSeen": "2026-11-09",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-09",
@@ -1960,12 +1825,12 @@
    "可開伙",
    "可入籍"
   ],
-  "img": "https://img1.591.com.tw/house/2026/11/18/179497946476581208.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/11/18/179497946476581208.jpg!510x400.jpg",
   "group": "新莊",
   "social": false,
   "source": "新莊-可租補",
   "firstSeen": "2026-11-30",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-30",
@@ -1990,12 +1855,12 @@
    "有電梯",
    "隨時可遷入"
   ],
-  "img": "https://img2.591.com.tw/house/2026/05/24/177960393240709401.jpg!fit.1000x.water2.jpg",
+  "img": "https://img1.591.com.tw/house/2026/05/24/177960393240709401.jpg!fit.1000x.water2.jpg",
   "group": "萬華",
   "social": false,
   "source": "萬華-可租補",
   "firstSeen": "2026-11-09",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-09",
@@ -2029,7 +1894,7 @@
   "social": true,
   "source": "永和-社會住宅",
   "firstSeen": "2026-11-10",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-10",
@@ -2063,7 +1928,7 @@
   "social": true,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-10",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-10",
@@ -2101,7 +1966,7 @@
   "social": false,
   "source": "萬華-可租補",
   "firstSeen": "2026-11-10",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-10",
@@ -2126,12 +1991,12 @@
    "可開伙",
    "可養寵物"
   ],
-  "img": "https://img1.591.com.tw/house/2026/11/09/179422297670863201.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/11/09/179422297670863201.jpg!510x400.jpg",
   "group": "新莊",
   "social": true,
   "source": "新莊-可租補",
   "firstSeen": "2026-11-10",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-10",
@@ -2159,7 +2024,7 @@
   "social": false,
   "source": "萬華-可租補",
   "firstSeen": "2026-11-22",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-22",
@@ -2189,7 +2054,7 @@
   "social": false,
   "source": "永和-可租補",
   "firstSeen": "2026-11-15",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-15",
@@ -2218,12 +2083,12 @@
    "可開伙",
    "可養寵物"
   ],
-  "img": "https://img2.591.com.tw/house/2024/10/21/172950319709647200.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2024/10/21/172950319709647200.jpg!510x400.jpg",
   "group": "新莊",
   "social": true,
   "source": "新莊-社會住宅",
   "firstSeen": "2026-11-10",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-10",
@@ -2248,12 +2113,12 @@
    "隨時可遷入",
    "可開伙"
   ],
-  "img": "https://img1.591.com.tw/house/2026/10/03/179100501067346402.jpg!1000x.water2.jpg",
+  "img": "https://img2.591.com.tw/house/2026/10/03/179100501067346402.jpg!1000x.water2.jpg",
   "group": "永和",
   "social": false,
   "source": "永和-可租補",
   "firstSeen": "2026-11-19",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-19",
@@ -2287,7 +2152,7 @@
   "social": true,
   "source": "新莊-可租補",
   "firstSeen": "2026-11-11",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-11",
@@ -2317,7 +2182,7 @@
   "social": true,
   "source": "永和-社會住宅",
   "firstSeen": "2026-11-11",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-11",
@@ -2347,7 +2212,7 @@
   "social": true,
   "source": "中正-社會住宅",
   "firstSeen": "2026-11-12",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-12",
@@ -2361,11 +2226,11 @@
  },
  "22332735": {
   "id": "22332735",
-  "title": "可寵🐶東門中正紀念堂💖電梯3房平車有傢俱💖優選好屋",
+  "title": "可寵🐶東門中正紀念堂💖電梯3房有傢俱💖優選好屋",
   "link": "https://rent.591.com.tw/22332735",
-  "price": 65000,
-  "priceText": "65,000 元/月",
-  "spec": "整層住家3房2廳40.7坪3F/12F",
+  "price": 60000,
+  "priceText": "60,000 元/月",
+  "spec": "整層住家3房2廳30坪3F/12F",
   "address": "石園新城中正區-信義路一段",
   "distance": "距中正紀念堂599公尺",
   "tags": [
@@ -2381,11 +2246,15 @@
   "social": true,
   "source": "中正-可租補",
   "firstSeen": "2026-11-12",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-12",
     "price": 65000
+   },
+   {
+    "date": "2026-12-04",
+    "price": 60000
    }
   ]
  },
@@ -2411,7 +2280,7 @@
   "social": true,
   "source": "板橋-社會住宅",
   "firstSeen": "2026-11-12",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-12",
@@ -2434,12 +2303,12 @@
    "隨時可遷入",
    "可開伙"
   ],
-  "img": "https://img1.591.com.tw/house/2026/11/12/179446640351070806.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/11/12/179446640351070806.jpg!510x400.jpg",
   "group": "板橋",
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-12",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-12",
@@ -2464,12 +2333,12 @@
    "隨時可遷入",
    "可開伙"
   ],
-  "img": "https://img1.591.com.tw/house/2026/10/30/179335222772497407.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/10/30/179335222772497407.jpg!510x400.jpg",
   "group": "萬華",
   "social": true,
   "source": "萬華-可租補",
   "firstSeen": "2026-11-13",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-13",
@@ -2494,12 +2363,12 @@
    "免管理費",
    "可入籍"
   ],
-  "img": "https://img1.591.com.tw/house/2026/11/12/179447166449000400.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/11/12/179447166449000400.jpg!510x400.jpg",
   "group": "板橋",
   "social": true,
   "source": "板橋-社會住宅",
   "firstSeen": "2026-11-13",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-13",
@@ -2529,7 +2398,7 @@
   "social": true,
   "source": "新莊-社會住宅",
   "firstSeen": "2026-11-13",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-13",
@@ -2554,12 +2423,12 @@
    "可開伙",
    "可養寵物"
   ],
-  "img": "https://img2.591.com.tw/house/2026/11/27/179573574240132309.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2026/11/27/179573574240132309.jpg!510x400.jpg",
   "group": "板橋",
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-01",
@@ -2589,7 +2458,7 @@
   "social": true,
   "source": "中正-可租補",
   "firstSeen": "2026-11-13",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-13",
@@ -2618,12 +2487,12 @@
    "可開伙",
    "免管理費"
   ],
-  "img": "https://img2.591.com.tw/house/2026/11/13/179454851961295504.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2026/11/13/179454851961295504.jpg!510x400.jpg",
   "group": "板橋",
   "social": true,
   "source": "板橋-社會住宅",
   "firstSeen": "2026-11-13",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-13",
@@ -2653,7 +2522,7 @@
   "social": false,
   "source": "萬華-可租補",
   "firstSeen": "2026-11-13",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-13",
@@ -2678,12 +2547,12 @@
    "拎包入住",
    "近商圈"
   ],
-  "img": "https://img2.591.com.tw/video/cover/2026-11-13/3318681.png!1000x.water2.png",
+  "img": "https://img1.591.com.tw/video/cover/2026-11-13/3318681.png!1000x.water2.png",
   "group": "永和",
   "social": false,
   "source": "永和-可租補",
   "firstSeen": "2026-11-14",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-14",
@@ -2713,7 +2582,7 @@
   "social": false,
   "source": "新莊-可租補",
   "firstSeen": "2026-11-24",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-24",
@@ -2747,7 +2616,7 @@
   "social": false,
   "source": "永和-可租補",
   "firstSeen": "2026-11-14",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-14",
@@ -2772,12 +2641,12 @@
    "有電梯",
    "隨時可遷入"
   ],
-  "img": "https://img1.591.com.tw/house/2025/11/18/176345058564276207.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2025/11/18/176345058564276207.jpg!510x400.jpg",
   "group": "永和",
   "social": false,
   "source": "永和-可租補",
   "firstSeen": "2026-11-14",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-14",
@@ -2801,12 +2670,12 @@
    "可開伙",
    "免管理費"
   ],
-  "img": "https://img2.591.com.tw/house/2026/11/17/179489648195915007.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2026/11/17/179489648195915007.jpg!510x400.jpg",
   "group": "板橋",
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-27",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-27",
@@ -2836,7 +2705,7 @@
   "social": true,
   "source": "板橋-社會住宅",
   "firstSeen": "2026-11-15",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-15",
@@ -2860,12 +2729,12 @@
    "可開伙",
    "可養寵物"
   ],
-  "img": "https://img1.591.com.tw/house/2025/10/19/176085205138308500.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2025/10/19/176085205138308500.jpg!510x400.jpg",
   "group": "新莊",
   "social": false,
   "source": "新莊-可租補",
   "firstSeen": "2026-11-15",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-15",
@@ -2895,7 +2764,7 @@
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-01",
@@ -2925,7 +2794,7 @@
   "social": false,
   "source": "永和-可租補",
   "firstSeen": "2026-11-15",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-15",
@@ -2958,12 +2827,12 @@
    "可開伙",
    "免管理費"
   ],
-  "img": "https://img2.591.com.tw/house/2026/09/30/179074132848747507.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2026/09/30/179074132848747507.jpg!510x400.jpg",
   "group": "板橋",
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-15",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-15",
@@ -2992,41 +2861,11 @@
   "social": true,
   "source": "新莊-社會住宅",
   "firstSeen": "2026-11-15",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-15",
     "price": 58000
-   }
-  ]
- },
- "22352097": {
-  "id": "22352097",
-  "title": "3房2廳2衛-超值選擇🌶有明火🌶品位居所",
-  "link": "https://rent.591.com.tw/22352097",
-  "price": 25000,
-  "priceText": "25,000 元/月",
-  "spec": "整層住家3房2廳24坪4F/5F",
-  "address": "新莊區-民安西路150巷",
-  "distance": "距龍安大第398公尺",
-  "tags": [
-   "屋主直租",
-   "社會住宅",
-   "隨時可遷入",
-   "可開伙",
-   "可養寵物",
-   "免管理費"
-  ],
-  "img": "https://img2.591.com.tw/house/2026/11/15/179472387489821805.jpg!510x400.jpg",
-  "group": "新莊",
-  "social": true,
-  "source": "新莊-社會住宅",
-  "firstSeen": "2026-11-15",
-  "lastSeen": "2026-12-02",
-  "priceHistory": [
-   {
-    "date": "2026-11-15",
-    "price": 25000
    }
   ]
  },
@@ -3047,12 +2886,12 @@
    "隨時可遷入",
    "可開伙"
   ],
-  "img": "https://img1.591.com.tw/house/2026/11/15/179472696857284405.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/11/15/179472696857284405.jpg!510x400.jpg",
   "group": "新莊",
   "social": false,
   "source": "新莊-可租補",
   "firstSeen": "2026-11-18",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-18",
@@ -3082,7 +2921,7 @@
   "social": true,
   "source": "永和-社會住宅",
   "firstSeen": "2026-11-16",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-16",
@@ -3107,12 +2946,12 @@
    "可報稅",
    "隨時可遷入"
   ],
-  "img": "https://img2.591.com.tw/house/2026/10/16/179213686644589908.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2026/10/16/179213686644589908.jpg!510x400.jpg",
   "group": "新莊",
   "social": true,
   "source": "新莊-可租補",
   "firstSeen": "2026-11-29",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-29",
@@ -3141,7 +2980,7 @@
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-21",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-21",
@@ -3174,12 +3013,12 @@
    "可開伙",
    "可入籍"
   ],
-  "img": "https://img1.591.com.tw/house/2026/11/16/179481024643033005.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/11/16/179481024643033005.jpg!510x400.jpg",
   "group": "新莊",
   "social": true,
   "source": "新莊-社會住宅",
   "firstSeen": "2026-11-16",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-16",
@@ -3204,12 +3043,12 @@
    "拎包入住",
    "有電梯"
   ],
-  "img": "https://img1.591.com.tw/house/2026/11/02/179362390251665208.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/11/02/179362390251665208.jpg!510x400.jpg",
   "group": "板橋",
   "social": true,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-16",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-16",
@@ -3221,8 +3060,8 @@
   "id": "22359298",
   "title": "永和中正公寓🍎美妝四樓三房可租補🍎家具可談",
   "link": "https://rent.591.com.tw/22359298",
-  "price": 30000,
-  "priceText": "30,000 元/月",
+  "price": 28000,
+  "priceText": "28,000 元/月",
   "spec": "整層住家3房2廳20坪4F/4F",
   "address": "永和區-中正路2巷3弄",
   "distance": "距景平427公尺",
@@ -3234,16 +3073,20 @@
    "可開伙",
    "可養寵物"
   ],
-  "img": "https://img2.591.com.tw/house/2026/10/14/179195066559098505.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2026/10/14/179195066559098505.jpg!510x400.jpg",
   "group": "永和",
   "social": false,
   "source": "永和-可租補",
   "firstSeen": "2026-11-17",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-17",
     "price": 30000
+   },
+   {
+    "date": "2026-12-04",
+    "price": 28000
    }
   ]
  },
@@ -3269,7 +3112,7 @@
   "social": true,
   "source": "板橋-社會住宅",
   "firstSeen": "2026-11-17",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-17",
@@ -3294,12 +3137,12 @@
    "可開伙",
    "可養寵物"
   ],
-  "img": "https://img1.591.com.tw/house/2026/10/12/179179167356193205.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/10/12/179179167356193205.jpg!510x400.jpg",
   "group": "新莊",
   "social": true,
   "source": "新莊-社會住宅",
   "firstSeen": "2026-11-17",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-17",
@@ -3324,12 +3167,12 @@
    "隨時可遷入",
    "可開伙"
   ],
-  "img": "https://img1.591.com.tw/house/2026/10/27/179308119419479203.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/10/27/179308119419479203.jpg!510x400.jpg",
   "group": "中正",
   "social": false,
   "source": "中正-可租補",
   "firstSeen": "2026-11-18",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-18",
@@ -3354,12 +3197,12 @@
    "有電梯",
    "隨時可遷入"
   ],
-  "img": "https://img1.591.com.tw/house/2026/02/22/177174774630421600.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/02/22/177174774630421600.jpg!510x400.jpg",
   "group": "板橋",
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-17",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-17",
@@ -3384,12 +3227,12 @@
    "可開伙",
    "可養寵物"
   ],
-  "img": "https://img2.591.com.tw/video/cover/2026-11-17/3322933.png!1000x.water2.png",
+  "img": "https://img1.591.com.tw/video/cover/2026-11-17/3322933.png!1000x.water2.png",
   "group": "板橋",
   "social": true,
   "source": "板橋-社會住宅",
   "firstSeen": "2026-11-17",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-17",
@@ -3418,12 +3261,12 @@
    "有電梯",
    "隨時可遷入"
   ],
-  "img": "https://img2.591.com.tw/video/cover/2026-11-30/3338451.png!1000x.water2.png",
+  "img": "https://img1.591.com.tw/video/cover/2026-11-30/3338451.png!1000x.water2.png",
   "group": "新莊",
   "social": false,
   "source": "新莊-可租補",
   "firstSeen": "2026-11-30",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-30",
@@ -3453,7 +3296,7 @@
   "social": true,
   "source": "萬華-可租補",
   "firstSeen": "2026-11-17",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-17",
@@ -3478,12 +3321,12 @@
    "可開伙",
    "免管理費"
   ],
-  "img": "https://img1.591.com.tw/house/2026/11/17/179489510387607705.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/11/17/179489510387607705.jpg!510x400.jpg",
   "group": "板橋",
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-27",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-27",
@@ -3512,12 +3355,12 @@
    "可報稅",
    "近商圈"
   ],
-  "img": "https://img1.591.com.tw/house/2026/10/17/179223454945171904.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/10/17/179223454945171904.jpg!510x400.jpg",
   "group": "永和",
   "social": true,
   "source": "永和-可租補",
   "firstSeen": "2026-11-17",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-17",
@@ -3547,7 +3390,7 @@
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-18",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-18",
@@ -3572,46 +3415,16 @@
    "隨時可遷入",
    "可開伙"
   ],
-  "img": "https://img2.591.com.tw/video/cover/2026-11-17/3323967.png!1000x.water2.png",
+  "img": "https://img1.591.com.tw/video/cover/2026-11-17/3323967.png!1000x.water2.png",
   "group": "板橋",
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-23",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-23",
     "price": 28000
-   }
-  ]
- },
- "22367745": {
-  "id": "22367745",
-  "title": "租金補貼/生活機能超好寵物友善優選好屋",
-  "link": "https://rent.591.com.tw/22367745",
-  "price": 25000,
-  "priceText": "25,000 元/月",
-  "spec": "整層住家3房2廳24坪4F/4F",
-  "address": "新莊區-雙鳳路",
-  "distance": "距丹鳳498公尺",
-  "tags": [
-   "近捷運",
-   "免服務費",
-   "社會住宅",
-   "租金補貼",
-   "可報稅",
-   "拎包入住"
-  ],
-  "img": "https://img1.591.com.tw/house/2026/10/08/179143359113774005.jpg!510x400.jpg",
-  "group": "新莊",
-  "social": true,
-  "source": "新莊-可租補",
-  "firstSeen": "2026-11-18",
-  "lastSeen": "2026-12-02",
-  "priceHistory": [
-   {
-    "date": "2026-11-18",
-    "price": 25000
    }
   ]
  },
@@ -3637,7 +3450,7 @@
   "social": false,
   "source": "新莊-可租補",
   "firstSeen": "2026-11-18",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-18",
@@ -3662,12 +3475,12 @@
    "可報稅",
    "拎包入住"
   ],
-  "img": "https://img2.591.com.tw/house/2026/10/28/179318999943057803.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2026/10/28/179318999943057803.jpg!510x400.jpg",
   "group": "萬華",
   "social": true,
   "source": "萬華-可租補",
   "firstSeen": "2026-11-18",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-18",
@@ -3697,7 +3510,7 @@
   "social": true,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-18",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-18",
@@ -3726,12 +3539,12 @@
    "有電梯",
    "隨時可遷入"
   ],
-  "img": "https://img1.591.com.tw/video/cover/2026-10-18/3285993.png!1000x.water2.png",
+  "img": "https://img2.591.com.tw/video/cover/2026-10-18/3285993.png!1000x.water2.png",
   "group": "大同",
   "social": false,
   "source": "大同-可租補",
   "firstSeen": "2026-11-18",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-18",
@@ -3760,7 +3573,7 @@
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-18",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-18",
@@ -3790,7 +3603,7 @@
   "social": false,
   "source": "大同-可租補",
   "firstSeen": "2026-11-18",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-18",
@@ -3815,12 +3628,12 @@
    "隨時可遷入",
    "可開伙"
   ],
-  "img": "https://img2.591.com.tw/house/2026/10/20/179246775362956008.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2026/10/20/179246775362956008.jpg!510x400.jpg",
   "group": "板橋",
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-19",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-19",
@@ -3845,12 +3658,12 @@
    "隨時可遷入",
    "可開伙"
   ],
-  "img": "https://img2.591.com.tw/house/2026/11/18/179499176812362803.jpg!fit.1000x.water2.jpg",
+  "img": "https://img1.591.com.tw/house/2026/11/18/179499176812362803.jpg!fit.1000x.water2.jpg",
   "group": "新莊",
   "social": true,
   "source": "新莊-社會住宅",
   "firstSeen": "2026-11-19",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-19",
@@ -3875,12 +3688,12 @@
    "隨時可遷入",
    "可開伙"
   ],
-  "img": "https://img1.591.com.tw/house/2026/11/18/179499267191926308.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/11/18/179499267191926308.jpg!510x400.jpg",
   "group": "板橋",
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-19",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-19",
@@ -3909,7 +3722,7 @@
   "social": false,
   "source": "永和-可租補",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-02",
@@ -3939,7 +3752,7 @@
   "social": true,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-20",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-20",
@@ -3968,12 +3781,12 @@
    "隨時可遷入",
    "可開伙"
   ],
-  "img": "https://img1.591.com.tw/house/2013/03/31/136470120906963309.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2013/03/31/136470120906963309.jpg!510x400.jpg",
   "group": "板橋",
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-19",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-19",
@@ -3982,74 +3795,6 @@
    {
     "date": "2026-11-29",
     "price": 50000
-   }
-  ]
- },
- "22373652": {
-  "id": "22373652",
-  "title": "🌸江子翠站🌸天然瓦斯~可炊煮📍社會住宅優選好屋",
-  "link": "https://rent.591.com.tw/22373652",
-  "price": 29000,
-  "priceText": "29,000 元/月",
-  "spec": "整層住家3房2廳29.7坪4F/4F",
-  "address": "板橋區-文化路二段478巷",
-  "distance": "距江子翠站300公尺",
-  "tags": [
-   "屋主直租",
-   "影片賞屋",
-   "近捷運",
-   "社會住宅",
-   "租金補貼",
-   "可報稅"
-  ],
-  "img": "https://img1.591.com.tw/house/2026/11/20/179518303791669002.jpg!fit.1000x.water2.jpg",
-  "group": "板橋",
-  "social": true,
-  "source": "板橋-可租補",
-  "firstSeen": "2026-11-21",
-  "lastSeen": "2026-12-02",
-  "priceHistory": [
-   {
-    "date": "2026-11-21",
-    "price": 30000
-   },
-   {
-    "date": "2026-11-28",
-    "price": 29000
-   }
-  ]
- },
- "22375517": {
-  "id": "22375517",
-  "title": "👍永和社宅公寓二樓三房可雙租補免仲~近頂溪捷運~",
-  "link": "https://rent.591.com.tw/22375517",
-  "price": 30000,
-  "priceText": "30,000 元/月",
-  "spec": "整層住家3房2廳31坪2F/5F",
-  "address": "永和區-信義路40號",
-  "distance": "距頂溪246公尺",
-  "tags": [
-   "影片賞屋",
-   "近捷運",
-   "免服務費",
-   "社會住宅",
-   "租金補貼",
-   "可報稅"
-  ],
-  "img": "https://img2.591.com.tw/video/cover/2026-12-01/3340245.png!1000x.water2.png",
-  "group": "永和",
-  "social": true,
-  "source": "永和-可租補",
-  "firstSeen": "2026-11-19",
-  "lastSeen": "2026-12-02",
-  "priceHistory": [
-   {
-    "date": "2026-11-19",
-    "price": 35000
-   },
-   {
-    "date": "2026-12-01",
-    "price": 30000
    }
   ]
  },
@@ -4075,7 +3820,7 @@
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-19",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-19",
@@ -4100,16 +3845,46 @@
    "可開伙",
    "免管理費"
   ],
-  "img": "https://img2.591.com.tw/house/2026/11/19/179507119809543309.png!510x400.png",
+  "img": "https://img1.591.com.tw/house/2026/11/19/179507119809543309.png!510x400.png",
   "group": "板橋",
   "social": true,
   "source": "板橋-社會住宅",
   "firstSeen": "2026-11-19",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-19",
     "price": 30000
+   }
+  ]
+ },
+ "22377146": {
+  "id": "22377146",
+  "title": "頂溪站｜精品地段三房｜免仲費｜可租補優選好屋",
+  "link": "https://rent.591.com.tw/22377146",
+  "price": 26000,
+  "priceText": "26,000 元/月",
+  "spec": "整層住家3房2廳24坪4F/4F",
+  "address": "永和區-中興街",
+  "distance": "距頂溪256公尺",
+  "tags": [
+   "近捷運",
+   "新上架",
+   "免服務費",
+   "租金補貼",
+   "隨時可遷入",
+   "可開伙"
+  ],
+  "img": "https://img1.591.com.tw/house/2026/11/19/179507826688262809.jpg!510x400.jpg",
+  "group": "永和",
+  "social": false,
+  "source": "永和-可租補",
+  "firstSeen": "2026-12-04",
+  "lastSeen": "2026-12-04",
+  "priceHistory": [
+   {
+    "date": "2026-12-04",
+    "price": 26000
    }
   ]
  },
@@ -4130,12 +3905,12 @@
    "可開伙",
    "免管理費"
   ],
-  "img": "https://img2.591.com.tw/house/2026/07/14/178401344087605601.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2026/07/14/178401344087605601.jpg!510x400.jpg",
   "group": "新莊",
   "social": false,
   "source": "新莊-可租補",
   "firstSeen": "2026-11-20",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-20",
@@ -4165,7 +3940,7 @@
   "social": true,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-20",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-20",
@@ -4173,33 +3948,63 @@
    }
   ]
  },
- "22379830": {
-  "id": "22379830",
-  "title": "★台北我家電梯漂亮三房車★29083866",
-  "link": "https://rent.591.com.tw/22379830",
-  "price": 27000,
-  "priceText": "27,000 元/月",
-  "spec": "整層住家3房1廳34.8坪14F/14F",
-  "address": "新莊區-新北大道七段",
-  "distance": "距迴龍184公尺",
+ "22379328": {
+  "id": "22379328",
+  "title": "💎萬板大橋,華翠大橋旁|可寵物,租補|交通便利~💎",
+  "link": "https://rent.591.com.tw/22379328",
+  "price": 28000,
+  "priceText": "28,000 元/月",
+  "spec": "整層住家3房1廳25坪5F/5F",
+  "address": "板橋區-縣民大道三段",
+  "distance": "距翠華新村313公尺",
   "tags": [
-   "影片賞屋",
    "租金補貼",
    "可報稅",
+   "近商圈",
+   "可開伙",
+   "可養寵物",
+   "免管理費"
+  ],
+  "img": "https://img1.591.com.tw/house/2026/11/20/179511670337122404.jpg!510x400.jpg",
+  "group": "板橋",
+  "social": false,
+  "source": "板橋-可租補",
+  "firstSeen": "2026-12-04",
+  "lastSeen": "2026-12-04",
+  "priceHistory": [
+   {
+    "date": "2026-12-04",
+    "price": 28000
+   }
+  ]
+ },
+ "22379649": {
+  "id": "22379649",
+  "title": "板橋國慶路｜電梯3房｜免仲費｜可租補",
+  "link": "https://rent.591.com.tw/22379649",
+  "price": 33000,
+  "priceText": "33,000 元/月",
+  "spec": "整層住家3房2廳27坪2F/12F",
+  "address": "重慶台北板橋區-國慶路",
+  "distance": "距板橋後站287公尺",
+  "tags": [
+   "新上架",
+   "免服務費",
+   "租金補貼",
    "有電梯",
    "隨時可遷入",
    "可開伙"
   ],
-  "img": "https://img1.591.com.tw/house/2026/11/02/179359543873568304.jpg!1000x.water2.jpg",
-  "group": "新莊",
+  "img": "https://img2.591.com.tw/house/2026/11/16/179482291983867607.jpg!510x400.jpg",
+  "group": "板橋",
   "social": false,
-  "source": "新莊-可租補",
-  "firstSeen": "2026-11-20",
-  "lastSeen": "2026-12-02",
+  "source": "板橋-可租補",
+  "firstSeen": "2026-12-04",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
-    "date": "2026-11-20",
-    "price": 27000
+    "date": "2026-12-04",
+    "price": 33000
    }
   ]
  },
@@ -4220,12 +4025,12 @@
    "拎包入住",
    "近商圈"
   ],
-  "img": "https://img1.591.com.tw/house/2026/11/07/179401819111446508.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/11/07/179401819111446508.jpg!510x400.jpg",
   "group": "中正",
   "social": false,
   "source": "中正-可租補",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-01",
@@ -4255,7 +4060,7 @@
   "social": false,
   "source": "大同-可租補",
   "firstSeen": "2026-11-20",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-20",
@@ -4280,12 +4085,12 @@
    "可報稅",
    "近商圈"
   ],
-  "img": "https://img2.591.com.tw/house/2026/10/25/179291714256695807.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2026/10/25/179291714256695807.jpg!510x400.jpg",
   "group": "新莊",
   "social": false,
   "source": "新莊-可租補",
   "firstSeen": "2026-11-20",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-20",
@@ -4314,12 +4119,12 @@
    "可開伙",
    "可養寵物"
   ],
-  "img": "https://img2.591.com.tw/house/2026/12/02/179619048755552703.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2026/12/02/179619048755552703.jpg!510x400.jpg",
   "group": "板橋",
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-20",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-20",
@@ -4348,12 +4153,12 @@
    "可開伙",
    "有車位"
   ],
-  "img": "https://img1.591.com.tw/house/2026/11/21/179523055042729005.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/11/21/179523055042729005.jpg!510x400.jpg",
   "group": "新莊",
   "social": false,
   "source": "新莊-可租補",
   "firstSeen": "2026-11-21",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-21",
@@ -4387,7 +4192,7 @@
   "social": false,
   "source": "萬華-可租補",
   "firstSeen": "2026-11-21",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-21",
@@ -4412,12 +4217,12 @@
    "隨時可遷入",
    "可開伙"
   ],
-  "img": "https://img1.591.com.tw/house/2026/11/05/179388201579825702.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/11/05/179388201579825702.jpg!510x400.jpg",
   "group": "板橋",
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-21",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-21",
@@ -4442,12 +4247,12 @@
    "可開伙",
    "有車位"
   ],
-  "img": "https://img2.591.com.tw/house/2026/08/14/178669484674407702.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2026/08/14/178669484674407702.jpg!510x400.jpg",
   "group": "新莊",
   "social": false,
   "source": "新莊-可租補",
   "firstSeen": "2026-11-21",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-21",
@@ -4472,12 +4277,12 @@
    "隨時可遷入",
    "可開伙"
   ],
-  "img": "https://img1.591.com.tw/house/2026/07/30/178538802941253909.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/07/30/178538802941253909.jpg!510x400.jpg",
   "group": "新莊",
   "social": false,
   "source": "新莊-可租補",
   "firstSeen": "2026-11-21",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-21",
@@ -4507,7 +4312,7 @@
   "social": false,
   "source": "永和-可租補",
   "firstSeen": "2026-11-22",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-22",
@@ -4537,7 +4342,7 @@
   "social": true,
   "source": "永和-可租補",
   "firstSeen": "2026-11-22",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-22",
@@ -4567,7 +4372,7 @@
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-22",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-22",
@@ -4596,7 +4401,7 @@
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-22",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-22",
@@ -4621,12 +4426,12 @@
    "近商圈",
    "有電梯"
   ],
-  "img": "https://img2.591.com.tw/video/cover/2026-11-23/3330010.png!1000x.water2.png",
+  "img": "https://img1.591.com.tw/video/cover/2026-11-23/3330010.png!1000x.water2.png",
   "group": "板橋",
   "social": true,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-22",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-22",
@@ -4651,12 +4456,12 @@
    "可開伙",
    "可養寵物"
   ],
-  "img": "https://img2.591.com.tw/house/2024/10/27/173001949944929409.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2024/10/27/173001949944929409.jpg!510x400.jpg",
   "group": "板橋",
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-22",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-22",
@@ -4681,12 +4486,12 @@
    "可開伙",
    "有車位"
   ],
-  "img": "https://img1.591.com.tw/house/2026/08/02/178566503074945507.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/08/02/178566503074945507.jpg!510x400.jpg",
   "group": "板橋",
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-22",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-22",
@@ -4711,12 +4516,12 @@
    "拎包入住",
    "隨時可遷入"
   ],
-  "img": "https://img1.591.com.tw/house/2026/11/22/179533551350935207.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/11/22/179533551350935207.jpg!510x400.jpg",
   "group": "板橋",
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-23",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-23",
@@ -4746,7 +4551,7 @@
   "social": false,
   "source": "萬華-可租補",
   "firstSeen": "2026-11-23",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-23",
@@ -4771,12 +4576,12 @@
    "可開伙",
    "可養寵物"
   ],
-  "img": "https://img1.591.com.tw/house/2026/10/04/179108801204247801.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/10/04/179108801204247801.jpg!510x400.jpg",
   "group": "永和",
   "social": false,
   "source": "永和-可租補",
   "firstSeen": "2026-11-23",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-23",
@@ -4799,12 +4604,12 @@
    "可開伙",
    "可養寵物"
   ],
-  "img": "https://img2.591.com.tw/house/2026/11/23/179539931872400004.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2026/11/23/179539931872400004.jpg!510x400.jpg",
   "group": "新莊",
   "social": false,
   "source": "新莊-可租補",
   "firstSeen": "2026-11-23",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-23",
@@ -4841,12 +4646,12 @@
    "隨時可遷入",
    "可開伙"
   ],
-  "img": "https://img2.591.com.tw/house/2026/11/23/179540203669748908.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2026/11/23/179540203669748908.jpg!510x400.jpg",
   "group": "大同",
   "social": false,
   "source": "大同-可租補",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-02",
@@ -4858,8 +4663,8 @@
   "id": "22392708",
   "title": "🌟優質公寓3房🌟社宅🌟免服務費🌟可租補🌟全新裝潢",
   "link": "https://rent.591.com.tw/22392708",
-  "price": 25500,
-  "priceText": "25,500 元/月",
+  "price": 25000,
+  "priceText": "25,000 元/月",
   "spec": "整層住家3房2廳25.6坪4F/5F",
   "address": "板橋區-長江路一段",
   "distance": "距新埔民生696公尺",
@@ -4871,16 +4676,20 @@
    "隨時可遷入",
    "可開伙"
   ],
-  "img": "https://img2.591.com.tw/house/2026/08/19/178710875365964604.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2026/08/19/178710875365964604.jpg!510x400.jpg",
   "group": "板橋",
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-23",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-23",
     "price": 25500
+   },
+   {
+    "date": "2026-12-04",
+    "price": 25000
    }
   ]
  },
@@ -4906,7 +4715,7 @@
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-23",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-23",
@@ -4936,7 +4745,7 @@
   "social": false,
   "source": "萬華-可租補",
   "firstSeen": "2026-11-23",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-23",
@@ -4966,7 +4775,7 @@
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-23",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-23",
@@ -4990,12 +4799,12 @@
    "可開伙",
    "有車位"
   ],
-  "img": "https://img1.591.com.tw/house/2026/11/23/179541481044094706.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/11/23/179541481044094706.jpg!510x400.jpg",
   "group": "新莊",
   "social": false,
   "source": "新莊-可租補",
   "firstSeen": "2026-11-23",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-23",
@@ -5020,12 +4829,12 @@
    "租金補貼",
    "隨時可遷入"
   ],
-  "img": "https://img1.591.com.tw/video/cover/2026-11-23/3330256.png!1000x.water2.png",
+  "img": "https://img2.591.com.tw/video/cover/2026-11-23/3330256.png!1000x.water2.png",
   "group": "板橋",
   "social": true,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-23",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-23",
@@ -5055,7 +4864,7 @@
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-23",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-23",
@@ -5080,76 +4889,16 @@
    "近商圈",
    "有電梯"
   ],
-  "img": "https://img1.591.com.tw/house/2026/11/23/179541584400299303.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/11/23/179541584400299303.jpg!510x400.jpg",
   "group": "新莊",
   "social": true,
   "source": "新莊-社會住宅",
   "firstSeen": "2026-11-23",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-23",
     "price": 26000
-   }
-  ]
- },
- "22394680": {
-  "id": "22394680",
-  "title": "圓山❤️鬧中取慶🌈住家工作室首選",
-  "link": "https://rent.591.com.tw/22394680",
-  "price": 26000,
-  "priceText": "26,000 元/月",
-  "spec": "整層住家3房1廳29.3坪1F/2F",
-  "address": "大同區-庫倫街13巷2弄8號",
-  "distance": "距大龍峒保安宮159公尺",
-  "tags": [
-   "租金補貼",
-   "可報稅",
-   "近商圈",
-   "隨時可遷入",
-   "可開伙",
-   "可養寵物"
-  ],
-  "img": "https://img2.591.com.tw/house/2026/10/29/179325525314390402.jpg!510x400.jpg",
-  "group": "大同",
-  "social": false,
-  "source": "大同-可租補",
-  "firstSeen": "2026-11-23",
-  "lastSeen": "2026-12-02",
-  "priceHistory": [
-   {
-    "date": "2026-11-23",
-    "price": 26000
-   }
-  ]
- },
- "22395376": {
-  "id": "22395376",
-  "title": "[星鴻]浮州站2樓3房-宜居首選-可養寵🌺可炊煮",
-  "link": "https://rent.591.com.tw/22395376",
-  "price": 18000,
-  "priceText": "18,000 元/月",
-  "spec": "整層住家3房2廳23.7坪2F/5F",
-  "address": "板橋區-僑中二街10巷15號",
-  "distance": "距國立臺灣藝術大學451公尺",
-  "tags": [
-   "免服務費",
-   "社會住宅",
-   "拎包入住",
-   "隨時可遷入",
-   "可開伙",
-   "可養寵物"
-  ],
-  "img": "https://img1.591.com.tw/house/2026/11/23/179542262869086904.jpg!510x400.jpg",
-  "group": "板橋",
-  "social": true,
-  "source": "板橋-社會住宅",
-  "firstSeen": "2026-11-24",
-  "lastSeen": "2026-12-02",
-  "priceHistory": [
-   {
-    "date": "2026-11-24",
-    "price": 18000
    }
   ]
  },
@@ -5174,7 +4923,7 @@
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-24",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-24",
@@ -5204,7 +4953,7 @@
   "social": true,
   "source": "新莊-可租補",
   "firstSeen": "2026-11-24",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-24",
@@ -5234,7 +4983,7 @@
   "social": true,
   "source": "新莊-社會住宅",
   "firstSeen": "2026-11-24",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-24",
@@ -5264,7 +5013,7 @@
   "social": true,
   "source": "新莊-可租補",
   "firstSeen": "2026-11-24",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-24",
@@ -5293,7 +5042,7 @@
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-24",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-24",
@@ -5323,7 +5072,7 @@
   "social": true,
   "source": "板橋-社會住宅",
   "firstSeen": "2026-11-24",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-24",
@@ -5353,7 +5102,7 @@
   "social": true,
   "source": "板橋-社會住宅",
   "firstSeen": "2026-11-24",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-24",
@@ -5375,12 +5124,12 @@
    "租金補貼",
    "隨時可遷入"
   ],
-  "img": "https://img1.591.com.tw/house/2026/11/23/179544207858513502.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/11/23/179544207858513502.jpg!510x400.jpg",
   "group": "新莊",
   "social": false,
   "source": "新莊-可租補",
   "firstSeen": "2026-11-24",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-24",
@@ -5410,7 +5159,7 @@
   "social": false,
   "source": "永和-可租補",
   "firstSeen": "2026-11-24",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-24",
@@ -5440,7 +5189,7 @@
   "social": true,
   "source": "板橋-社會住宅",
   "firstSeen": "2026-11-24",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-24",
@@ -5470,7 +5219,7 @@
   "social": true,
   "source": "板橋-社會住宅",
   "firstSeen": "2026-11-24",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-24",
@@ -5495,12 +5244,12 @@
    "近商圈",
    "隨時可遷入"
   ],
-  "img": "https://img1.591.com.tw/house/2026/10/01/179084308498846901.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/10/01/179084308498846901.jpg!510x400.jpg",
   "group": "中正",
   "social": false,
   "source": "中正-可租補",
   "firstSeen": "2026-11-24",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-24",
@@ -5530,7 +5279,7 @@
   "social": true,
   "source": "新莊-可租補",
   "firstSeen": "2026-11-24",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-24",
@@ -5564,7 +5313,7 @@
   "social": false,
   "source": "新莊-可租補",
   "firstSeen": "2026-11-25",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-25",
@@ -5594,7 +5343,7 @@
   "social": true,
   "source": "新莊-可租補",
   "firstSeen": "2026-11-25",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-25",
@@ -5628,71 +5377,11 @@
   "social": false,
   "source": "大同-可租補",
   "firstSeen": "2026-11-25",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-25",
     "price": 180000
-   }
-  ]
- },
- "22405514": {
-  "id": "22405514",
-  "title": "大橋頭🚇新裝潢🔥租補入籍✅寵物❤️變頻冷氣✔️天然瓦斯優選好屋",
-  "link": "https://rent.591.com.tw/22405514",
-  "price": 37000,
-  "priceText": "37,000 元/月",
-  "spec": "整層住家3房1廳24.2坪4F/4F",
-  "address": "大同區-延平北路三段99巷3弄",
-  "distance": "距大橋頭524公尺",
-  "tags": [
-   "租金補貼",
-   "可報稅",
-   "拎包入住",
-   "近商圈",
-   "隨時可遷入",
-   "可開伙"
-  ],
-  "img": "https://img2.591.com.tw/house/2026/11/25/179559715997840309.jpg!510x400.jpg",
-  "group": "大同",
-  "social": false,
-  "source": "大同-可租補",
-  "firstSeen": "2026-11-25",
-  "lastSeen": "2026-12-02",
-  "priceHistory": [
-   {
-    "date": "2026-11-25",
-    "price": 37000
-   }
-  ]
- },
- "22406849": {
-  "id": "22406849",
-  "title": "✨可租補/近迴龍站/優質低樓層出租/適合家庭",
-  "link": "https://rent.591.com.tw/22406849",
-  "price": 22000,
-  "priceText": "22,000 元/月",
-  "spec": "整層住家3房1廳32坪3F/5F",
-  "address": "全球御花園新莊區-中正路",
-  "distance": "距迴龍30公尺",
-  "tags": [
-   "近捷運",
-   "免服務費",
-   "社會住宅",
-   "租金補貼",
-   "可報稅",
-   "隨時可遷入"
-  ],
-  "img": "https://img2.591.com.tw/house/2026/11/25/179559856194769002.jpg!510x400.jpg",
-  "group": "新莊",
-  "social": true,
-  "source": "新莊-可租補",
-  "firstSeen": "2026-11-26",
-  "lastSeen": "2026-12-02",
-  "priceHistory": [
-   {
-    "date": "2026-11-26",
-    "price": 22000
    }
   ]
  },
@@ -5712,69 +5401,12 @@
    "隨時可遷入",
    "可開伙"
   ],
-  "img": "https://img2.591.com.tw/house/2026/11/25/179560500425203105.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2026/11/25/179560500425203105.jpg!510x400.jpg",
   "group": "新莊",
   "social": false,
   "source": "新莊-可租補",
   "firstSeen": "2026-11-26",
-  "lastSeen": "2026-12-02",
-  "priceHistory": [
-   {
-    "date": "2026-11-26",
-    "price": 22000
-   }
-  ]
- },
- "22407577": {
-  "id": "22407577",
-  "title": "迴龍🚝租補報稅✅變頻冷暖❤️大空間👍家庭首選",
-  "link": "https://rent.591.com.tw/22407577",
-  "price": 22000,
-  "priceText": "22,000 元/月",
-  "spec": "整層住家3房2廳30.1坪3F/5F",
-  "address": "新莊區-中正路",
-  "distance": "距迴龍68公尺",
-  "tags": [
-   "租金補貼",
-   "可報稅",
-   "近商圈",
-   "隨時可遷入",
-   "可開伙"
-  ],
-  "img": "https://img1.591.com.tw/house/2026/11/25/179561688888889402.jpg!510x400.jpg",
-  "group": "新莊",
-  "social": false,
-  "source": "新莊-可租補",
-  "firstSeen": "2026-11-26",
-  "lastSeen": "2026-12-02",
-  "priceHistory": [
-   {
-    "date": "2026-11-26",
-    "price": 22000
-   }
-  ]
- },
- "22407832": {
-  "id": "22407832",
-  "title": "迴龍🏠租補免爬高❤️台水電👍變頻冷暖✅空間寬廠前後陽台",
-  "link": "https://rent.591.com.tw/22407832",
-  "price": 22000,
-  "priceText": "22,000 元/月",
-  "spec": "整層住家3房2廳31.9坪3F/5F",
-  "address": "全球御花園新莊區-中正路",
-  "distance": "距迴龍30公尺",
-  "tags": [
-   "租金補貼",
-   "近商圈",
-   "隨時可遷入",
-   "可開伙"
-  ],
-  "img": "https://img1.591.com.tw/house/2026/11/26/179562369978427204.jpg!510x400.jpg",
-  "group": "新莊",
-  "social": false,
-  "source": "新莊-可租補",
-  "firstSeen": "2026-11-26",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-26",
@@ -5798,12 +5430,12 @@
    "可開伙",
    "免管理費"
   ],
-  "img": "https://img1.591.com.tw/house/2026/11/25/179561674017490308.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/11/25/179561674017490308.jpg!510x400.jpg",
   "group": "板橋",
   "social": true,
   "source": "板橋-社會住宅",
   "firstSeen": "2026-11-26",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-26",
@@ -5828,12 +5460,12 @@
    "可開伙",
    "可養寵物"
   ],
-  "img": "https://img1.591.com.tw/house/2026/11/26/179565490868693800.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/11/26/179565490868693800.jpg!510x400.jpg",
   "group": "板橋",
   "social": true,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-26",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-26",
@@ -5867,7 +5499,7 @@
   "social": true,
   "source": "板橋-社會住宅",
   "firstSeen": "2026-11-26",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-26",
@@ -5892,12 +5524,12 @@
    "有電梯",
    "隨時可遷入"
   ],
-  "img": "https://img2.591.com.tw/house/2026/11/26/179566180334627108.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2026/11/26/179566180334627108.jpg!510x400.jpg",
   "group": "新莊",
   "social": true,
   "source": "新莊-社會住宅",
   "firstSeen": "2026-11-26",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-26",
@@ -5926,12 +5558,12 @@
    "隨時可遷入",
    "可開伙"
   ],
-  "img": "https://img2.591.com.tw/house/2026/10/21/179251319026879905.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2026/10/21/179251319026879905.jpg!510x400.jpg",
   "group": "永和",
   "social": true,
   "source": "永和-可租補",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-02",
@@ -5961,7 +5593,7 @@
   "social": false,
   "source": "新莊-可租補",
   "firstSeen": "2026-11-26",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-26",
@@ -5989,41 +5621,11 @@
   "social": false,
   "source": "新莊-可租補",
   "firstSeen": "2026-11-26",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-26",
     "price": 25000
-   }
-  ]
- },
- "22410238": {
-  "id": "22410238",
-  "title": "台北車站｜京站百貨｜可租補🔥可寵物🦮地點極佳💥優選好屋",
-  "link": "https://rent.591.com.tw/22410238",
-  "price": 37500,
-  "priceText": "37,500 元/月",
-  "spec": "整層住家3房1廳15坪3F/4F",
-  "address": "大同區-長安西路78巷4弄",
-  "distance": "距中山356公尺",
-  "tags": [
-   "近捷運",
-   "租金補貼",
-   "可報稅",
-   "拎包入住",
-   "近商圈",
-   "隨時可遷入"
-  ],
-  "img": "https://img2.591.com.tw/house/2026/11/26/179566828200054103.jpg!510x400.jpg",
-  "group": "大同",
-  "social": false,
-  "source": "大同-可租補",
-  "firstSeen": "2026-11-26",
-  "lastSeen": "2026-12-02",
-  "priceHistory": [
-   {
-    "date": "2026-11-26",
-    "price": 37500
    }
   ]
  },
@@ -6049,7 +5651,7 @@
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-26",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-26",
@@ -6079,7 +5681,7 @@
   "social": true,
   "source": "新莊-社會住宅",
   "firstSeen": "2026-11-26",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-26",
@@ -6109,7 +5711,7 @@
   "social": true,
   "source": "板橋-社會住宅",
   "firstSeen": "2026-11-26",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-26",
@@ -6117,33 +5719,32 @@
    }
   ]
  },
- "22412255": {
-  "id": "22412255",
-  "title": "🌈新埔站樓上｜系統收納｜浴缸｜泳池健身房☀️阿傳☀️",
-  "link": "https://rent.591.com.tw/22412255",
-  "price": 47340,
-  "priceText": "47,340 元/月",
-  "spec": "整層住家3房2廳26.2坪10F/43F",
-  "address": "新巨蛋板橋區-文化路一段",
-  "distance": "距新埔43公尺",
+ "22412532": {
+  "id": "22412532",
+  "title": "新莊歐洲村高樓層質感三房雙衛+平面車位(可以申請租屋補助)",
+  "link": "https://rent.591.com.tw/22412532",
+  "price": 43800,
+  "priceText": "43,800 元/月",
+  "spec": "整層住家3房2廳22.3坪11F/12F",
+  "address": "台北君悅路易區新莊區-立信一街",
+  "distance": "距大有巴士新莊站309公尺",
   "tags": [
-   "影片賞屋",
-   "近捷運",
    "租金補貼",
-   "近商圈",
+   "拎包入住",
    "有電梯",
-   "隨時可遷入"
+   "可開伙",
+   "有車位"
   ],
-  "img": "https://img2.591.com.tw/video/cover/2026-11-26/3334606.png!1000x.water2.png",
-  "group": "板橋",
+  "img": "https://img1.591.com.tw/house/2026/11/26/179568876293132007.jpg!510x400.jpg",
+  "group": "新莊",
   "social": false,
-  "source": "板橋-可租補",
-  "firstSeen": "2026-11-27",
-  "lastSeen": "2026-12-02",
+  "source": "新莊-可租補",
+  "firstSeen": "2026-12-04",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
-    "date": "2026-11-27",
-    "price": 47340
+    "date": "2026-12-04",
+    "price": 43800
    }
   ]
  },
@@ -6164,12 +5765,12 @@
    "租金補貼",
    "可報稅"
   ],
-  "img": "https://img1.591.com.tw/video/cover/2026-07-14/3164050.png!1000x.water2.png",
+  "img": "https://img2.591.com.tw/video/cover/2026-07-14/3164050.png!1000x.water2.png",
   "group": "永和",
   "social": true,
   "source": "永和-可租補",
   "firstSeen": "2026-11-27",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-27",
@@ -6199,7 +5800,7 @@
   "social": true,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-27",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-27",
@@ -6229,7 +5830,7 @@
   "social": true,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-27",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-27",
@@ -6245,38 +5846,9 @@
    }
   ]
  },
- "22413109": {
-  "id": "22413109",
-  "title": "近豐年國小◆超值3房◆可租補可停機車★採光",
-  "link": "https://rent.591.com.tw/22413109",
-  "price": 19999,
-  "priceText": "19,999 元/月",
-  "spec": "整層住家3房2廳30坪1F/5F",
-  "address": "新莊區-新莊路649巷",
-  "distance": "距新莊728公尺",
-  "tags": [
-   "近捷運",
-   "租金補貼",
-   "隨時可遷入",
-   "可開伙",
-   "免管理費"
-  ],
-  "img": "https://img1.591.com.tw/house/2026/11/17/179491584857392504.jpg!510x400.jpg",
-  "group": "新莊",
-  "social": false,
-  "source": "新莊-可租補",
-  "firstSeen": "2026-11-27",
-  "lastSeen": "2026-12-02",
-  "priceHistory": [
-   {
-    "date": "2026-11-27",
-    "price": 19999
-   }
-  ]
- },
  "22414257": {
   "id": "22414257",
-  "title": "新莊後港一路電梯採光三房❤️可租補❤️台水電❤️垃圾代收優選好屋",
+  "title": "新莊後港一路電梯採光三房❤️可租補❤️台水電❤️垃圾代收",
   "link": "https://rent.591.com.tw/22414257",
   "price": 25000,
   "priceText": "25,000 元/月",
@@ -6285,18 +5857,18 @@
   "distance": "距丹鳳697公尺",
   "tags": [
    "近捷運",
-   "新上架",
    "租金補貼",
    "近商圈",
    "有電梯",
-   "隨時可遷入"
+   "隨時可遷入",
+   "可開伙"
   ],
   "img": "https://img2.591.com.tw/house/2026/11/27/179574274299660305.jpg!510x400.jpg",
   "group": "新莊",
   "social": false,
   "source": "新莊-可租補",
   "firstSeen": "2026-11-27",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-27",
@@ -6319,18 +5891,18 @@
   "distance": "距捷運新莊副都心站(中央路)142公尺",
   "tags": [
    "近捷運",
-   "新上架",
    "租金補貼",
    "可報稅",
    "近商圈",
-   "有電梯"
+   "有電梯",
+   "隨時可遷入"
   ],
   "img": "https://img2.591.com.tw/house/2026/04/20/177666717086679502.jpg!510x400.jpg",
   "group": "新莊",
   "social": false,
   "source": "新莊-可租補",
   "firstSeen": "2026-11-27",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-27",
@@ -6348,7 +5920,6 @@
   "address": "永和區-永利路81巷18弄1號",
   "distance": "距永利路站[新巴士]420公尺",
   "tags": [
-   "新上架",
    "免服務費",
    "社會住宅",
    "可報稅",
@@ -6360,7 +5931,7 @@
   "social": true,
   "source": "永和-社會住宅",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-01",
@@ -6370,7 +5941,7 @@
  },
  "22416504": {
   "id": "22416504",
-  "title": "👍永和社宅公寓二樓三房可雙租補入籍免仲~近頂溪捷運~優選好屋",
+  "title": "👍永和社宅公寓二樓三房可雙租補入籍免仲~近頂溪捷運~",
   "link": "https://rent.591.com.tw/22416504",
   "price": 30000,
   "priceText": "30,000 元/月",
@@ -6380,17 +5951,17 @@
   "tags": [
    "影片賞屋",
    "近捷運",
-   "新上架",
    "免服務費",
    "社會住宅",
-   "租金補貼"
+   "租金補貼",
+   "可報稅"
   ],
-  "img": "https://img1.591.com.tw/video/cover/2026-12-01/3340261.png!1000x.water2.png",
+  "img": "https://img2.591.com.tw/video/cover/2026-12-01/3340261.png!1000x.water2.png",
   "group": "永和",
   "social": true,
   "source": "永和-可租補",
   "firstSeen": "2026-11-27",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-27",
@@ -6414,17 +5985,17 @@
   "tags": [
    "影片賞屋",
    "近捷運",
-   "新上架",
    "租金補貼",
    "拎包入住",
-   "近商圈"
+   "近商圈",
+   "隨時可遷入"
   ],
   "img": "https://img2.591.com.tw/video/cover/2026-11-27/3335818.png!1000x.water2.png",
   "group": "板橋",
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-27",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-27",
@@ -6434,7 +6005,7 @@
  },
  "22417078": {
   "id": "22417078",
-  "title": "✅喬陽社宅可租補🏠3房2衛舒適美宅⭐電梯社區大樓📍屋況佳優選好屋",
+  "title": "✅喬陽社宅可租補🏠3房2衛舒適美宅⭐電梯社區大樓📍屋況佳",
   "link": "https://rent.591.com.tw/22417078",
   "price": 31200,
   "priceText": "31,200 元/月",
@@ -6442,19 +6013,19 @@
   "address": "新莊區-中平路182號",
   "distance": "距大有巴士新莊站388公尺",
   "tags": [
-   "新上架",
    "免服務費",
    "社會住宅",
    "租金補貼",
    "可報稅",
-   "拎包入住"
+   "拎包入住",
+   "近商圈"
   ],
-  "img": "https://img2.591.com.tw/house/2026/11/27/179576430585695301.png!510x400.png",
+  "img": "https://img1.591.com.tw/house/2026/11/27/179576430585695301.png!510x400.png",
   "group": "新莊",
   "social": true,
   "source": "新莊-可租補",
   "firstSeen": "2026-11-27",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-27",
@@ -6473,18 +6044,18 @@
   "distance": "距板橋後站142公尺",
   "tags": [
    "影片賞屋",
-   "新上架",
    "免服務費",
    "社會住宅",
    "可報稅",
-   "可開伙"
+   "可開伙",
+   "可養寵物"
   ],
-  "img": "https://img2.591.com.tw/video/cover/2026-11-27/3335939.png!1000x.water2.png",
+  "img": "https://img1.591.com.tw/video/cover/2026-11-27/3335939.png!1000x.water2.png",
   "group": "板橋",
   "social": true,
   "source": "板橋-社會住宅",
   "firstSeen": "2026-11-27",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-27",
@@ -6503,18 +6074,18 @@
   "distance": "距新埔民生479公尺",
   "tags": [
    "近捷運",
-   "新上架",
    "免服務費",
    "社會住宅",
    "租金補貼",
-   "可報稅"
+   "可報稅",
+   "拎包入住"
   ],
-  "img": "https://img1.591.com.tw/house/2026/11/27/179576776951317506.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/11/27/179576776951317506.jpg!510x400.jpg",
   "group": "板橋",
   "social": true,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-27",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-27",
@@ -6544,7 +6115,7 @@
   "social": true,
   "source": "板橋-社會住宅",
   "firstSeen": "2026-11-27",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-27",
@@ -6554,7 +6125,7 @@
  },
  "22417661": {
   "id": "22417661",
-  "title": "【星鴻社宅】丹鳳捷運站9分鐘2+1房美寓(可報稅租補)優選好屋",
+  "title": "【星鴻社宅】丹鳳捷運站9分鐘2+1房美寓(可報稅租補)",
   "link": "https://rent.591.com.tw/22417661",
   "price": 18500,
   "priceText": "18,500 元/月",
@@ -6563,18 +6134,18 @@
   "distance": "距丹鳳587公尺",
   "tags": [
    "近捷運",
-   "新上架",
    "免服務費",
    "社會住宅",
    "可報稅",
-   "近商圈"
+   "近商圈",
+   "隨時可遷入"
   ],
   "img": "https://img1.591.com.tw/house/2026/10/03/179099904350946009.jpg!510x400.jpg",
   "group": "新莊",
   "social": true,
   "source": "新莊-社會住宅",
   "firstSeen": "2026-11-27",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-27",
@@ -6593,18 +6164,18 @@
   "distance": "距新莊541公尺",
   "tags": [
    "近捷運",
-   "新上架",
    "租金補貼",
    "可報稅",
    "有電梯",
-   "隨時可遷入"
+   "隨時可遷入",
+   "可開伙"
   ],
-  "img": "https://img1.591.com.tw/house/2026/09/21/178998000356491603.png!510x400.png",
+  "img": "https://img2.591.com.tw/house/2026/09/21/178998000356491603.png!510x400.png",
   "group": "新莊",
   "social": false,
   "source": "新莊-可租補",
   "firstSeen": "2026-11-28",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-28",
@@ -6629,12 +6200,12 @@
    "有電梯",
    "隨時可遷入"
   ],
-  "img": "https://img2.591.com.tw/house/2026/12/02/179620371037197002.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2026/12/02/179620371037197002.jpg!510x400.jpg",
   "group": "新莊",
   "social": false,
   "source": "新莊-可租補",
   "firstSeen": "2026-11-28",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-28",
@@ -6656,19 +6227,19 @@
   "address": "大同區-環河北路二段389號",
   "distance": "距社子消防分隊276公尺",
   "tags": [
-   "新上架",
    "社會住宅",
    "可報稅",
    "隨時可遷入",
    "可開伙",
-   "免管理費"
+   "免管理費",
+   "可入籍"
   ],
-  "img": "https://img2.591.com.tw/house/2026/11/27/179577624639327801.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2026/11/27/179577624639327801.jpg!510x400.jpg",
   "group": "大同",
   "social": true,
   "source": "大同-社會住宅",
   "firstSeen": "2026-11-28",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-28",
@@ -6692,17 +6263,17 @@
   "tags": [
    "影片賞屋",
    "近捷運",
-   "新上架",
    "租金補貼",
    "拎包入住",
-   "近商圈"
+   "近商圈",
+   "有電梯"
   ],
   "img": "https://img1.591.com.tw/video/cover/2026-10-31/3301900.png!1000x.water2.png",
   "group": "大同",
   "social": false,
   "source": "大同-可租補",
   "firstSeen": "2026-11-28",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-28",
@@ -6726,51 +6297,21 @@
   "tags": [
    "影片賞屋",
    "近捷運",
-   "新上架",
    "租金補貼",
    "拎包入住",
-   "近商圈"
+   "近商圈",
+   "有電梯"
   ],
-  "img": "https://img2.591.com.tw/video/cover/2026-10-31/3301900.png!1000x.water2.png",
+  "img": "https://img1.591.com.tw/video/cover/2026-10-31/3301900.png!1000x.water2.png",
   "group": "大同",
   "social": false,
   "source": "大同-可租補",
   "firstSeen": "2026-11-28",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-28",
     "price": 34499
-   }
-  ]
- },
- "22419571": {
-  "id": "22419571",
-  "title": "💓中山捷運/京站2*1可養寵物可報稅可補助優選好屋",
-  "link": "https://rent.591.com.tw/22419571",
-  "price": 37500,
-  "priceText": "37,500 元/月",
-  "spec": "整層住家3房1廳20坪3F/4F",
-  "address": "大同區-長安西路78巷4弄",
-  "distance": "距中山356公尺",
-  "tags": [
-   "近捷運",
-   "新上架",
-   "租金補貼",
-   "可報稅",
-   "拎包入住",
-   "近商圈"
-  ],
-  "img": "https://img1.591.com.tw/house/2022/10/08/166522512403416318.jpg!510x400.jpg",
-  "group": "大同",
-  "social": false,
-  "source": "大同-可租補",
-  "firstSeen": "2026-11-28",
-  "lastSeen": "2026-12-02",
-  "priceHistory": [
-   {
-    "date": "2026-11-28",
-    "price": 37500
    }
   ]
  },
@@ -6791,12 +6332,12 @@
    "隨時可遷入",
    "可開伙"
   ],
-  "img": "https://img1.591.com.tw/house/2026/08/11/178645324936890300.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/08/11/178645324936890300.jpg!510x400.jpg",
   "group": "永和",
   "social": false,
   "source": "永和-可租補",
   "firstSeen": "2026-11-28",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-28",
@@ -6826,7 +6367,7 @@
   "social": true,
   "source": "永和-社會住宅",
   "firstSeen": "2026-11-28",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-28",
@@ -6844,19 +6385,19 @@
   "address": "永陞聯合公園新莊區-富貴路",
   "distance": "距捷運新莊副都心站(中央路)400公尺",
   "tags": [
-   "近捷運",
    "新上架",
    "租金補貼",
    "有電梯",
    "隨時可遷入",
-   "可開伙"
+   "可開伙",
+   "有車位"
   ],
   "img": "https://img1.591.com.tw/house/2026/11/28/179584375213743705.jpeg!510x400.jpeg",
   "group": "新莊",
   "social": false,
   "source": "新莊-可租補",
   "firstSeen": "2026-11-28",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-28",
@@ -6881,12 +6422,12 @@
    "隨時可遷入",
    "可開伙"
   ],
-  "img": "https://img2.591.com.tw/video/cover/2025-09-21/2557654.png!1000x.water2.png",
+  "img": "https://img1.591.com.tw/video/cover/2025-09-21/2557654.png!1000x.water2.png",
   "group": "板橋",
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-28",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-28",
@@ -6916,7 +6457,7 @@
   "social": false,
   "source": "新莊-可租補",
   "firstSeen": "2026-11-28",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-28",
@@ -6930,7 +6471,7 @@
  },
  "22421455": {
   "id": "22421455",
-  "title": "無管理費🍎可炊煮~男女皆可🍎宜居首選",
+  "title": "無管理費🍎可炊煮~男女皆可🍎宜居首選優選好屋",
   "link": "https://rent.591.com.tw/22421455",
   "price": 25000,
   "priceText": "25,000 元/月",
@@ -6950,41 +6491,11 @@
   "social": false,
   "source": "永和-可租補",
   "firstSeen": "2026-11-29",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-29",
     "price": 25000
-   }
-  ]
- },
- "22421532": {
-  "id": "22421532",
-  "title": "❤️西門桂林家樂福3房✨雙衛浴廚房⭐️天然瓦斯",
-  "link": "https://rent.591.com.tw/22421532",
-  "price": 32000,
-  "priceText": "32,000 元/月",
-  "spec": "整層住家3房2廳33.9坪4F/7F",
-  "address": "萬華區-永福街",
-  "distance": "距西門541公尺",
-  "tags": [
-   "近捷運",
-   "新上架",
-   "租金補貼",
-   "近商圈",
-   "有電梯",
-   "隨時可遷入"
-  ],
-  "img": "https://img2.591.com.tw/house/2026/11/28/179585816109972101.jpg!510x400.jpg",
-  "group": "萬華",
-  "social": false,
-  "source": "萬華-可租補",
-  "firstSeen": "2026-11-29",
-  "lastSeen": "2026-12-02",
-  "priceHistory": [
-   {
-    "date": "2026-11-29",
-    "price": 32000
    }
   ]
  },
@@ -7010,7 +6521,7 @@
   "social": false,
   "source": "大同-可租補",
   "firstSeen": "2026-11-29",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-29",
@@ -7040,7 +6551,7 @@
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-29",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-29",
@@ -7070,7 +6581,7 @@
   "social": false,
   "source": "新莊-可租補",
   "firstSeen": "2026-11-29",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-29",
@@ -7095,12 +6606,12 @@
    "隨時可遷入",
    "可開伙"
   ],
-  "img": "https://img1.591.com.tw/house/2026/07/17/178428320368234404.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/07/17/178428320368234404.jpg!510x400.jpg",
   "group": "板橋",
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-29",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-29",
@@ -7130,7 +6641,7 @@
   "social": false,
   "source": "新莊-可租補",
   "firstSeen": "2026-11-29",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-29",
@@ -7160,41 +6671,11 @@
   "social": false,
   "source": "萬華-可租補",
   "firstSeen": "2026-11-29",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-29",
     "price": 66000
-   }
-  ]
- },
- "22423405": {
-  "id": "22423405",
-  "title": "捷運新莊站走路兩分鐘電梯2+1房高檔裝潢附全套家具家電可租補優選好屋",
-  "link": "https://rent.591.com.tw/22423405",
-  "price": 32500,
-  "priceText": "32,500 元/月",
-  "spec": "整層住家3房2廳24坪5F/6F",
-  "address": "新莊大街新莊區-新莊路",
-  "distance": "距新莊272公尺",
-  "tags": [
-   "近捷運",
-   "新上架",
-   "租金補貼",
-   "拎包入住",
-   "有電梯",
-   "隨時可遷入"
-  ],
-  "img": "https://img1.591.com.tw/house/2024/03/06/170973871763490702.jpg!510x400.jpg",
-  "group": "新莊",
-  "social": false,
-  "source": "新莊-可租補",
-  "firstSeen": "2026-11-29",
-  "lastSeen": "2026-12-02",
-  "priceHistory": [
-   {
-    "date": "2026-11-29",
-    "price": 32500
    }
   ]
  },
@@ -7220,7 +6701,7 @@
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-30",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-30",
@@ -7245,12 +6726,12 @@
    "拎包入住",
    "隨時可遷入"
   ],
-  "img": "https://img2.591.com.tw/house/2026/11/02/179362855514205602.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2026/11/02/179362855514205602.jpg!510x400.jpg",
   "group": "新莊",
   "social": false,
   "source": "新莊-可租補",
   "firstSeen": "2026-11-30",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-30",
@@ -7272,19 +6753,19 @@
   "address": "新莊區-幸福路675號",
   "distance": "距頭前庄1430公尺",
   "tags": [
-   "影片賞屋",
    "新上架",
    "免服務費",
    "社會住宅",
    "租金補貼",
-   "可報稅"
+   "可報稅",
+   "近商圈"
   ],
-  "img": "https://img1.591.com.tw/video/cover/2026-11-29/3338162.png!1000x.water2.png",
+  "img": "https://img2.591.com.tw/house/2026/11/29/179594461719515500.jpg!510x400.jpg",
   "group": "新莊",
   "social": true,
   "source": "新莊-可租補",
   "firstSeen": "2026-11-30",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-30",
@@ -7314,7 +6795,7 @@
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-30",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-30",
@@ -7324,7 +6805,7 @@
  },
  "22424865": {
   "id": "22424865",
-  "title": "(仲介請勿打擾)屋主自租・全新整理・近捷運新埔站5分鐘優選好屋",
+  "title": "新埔站5分近中山國中｜全新整理3房｜屋主自租仲介勿擾優選好屋",
   "link": "https://rent.591.com.tw/22424865",
   "price": 28800,
   "priceText": "28,800 元/月",
@@ -7344,7 +6825,7 @@
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-30",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-30",
@@ -7374,7 +6855,7 @@
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-30",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-30",
@@ -7399,12 +6880,12 @@
    "可報稅",
    "拎包入住"
   ],
-  "img": "https://img2.591.com.tw/house/2026/11/16/179483637275316001.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2026/11/16/179483637275316001.jpg!510x400.jpg",
   "group": "萬華",
   "social": true,
   "source": "萬華-社會住宅",
   "firstSeen": "2026-11-30",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-30",
@@ -7429,12 +6910,12 @@
    "可報稅",
    "拎包入住"
   ],
-  "img": "https://img2.591.com.tw/house/2026/11/29/179596318404840508.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2026/11/29/179596318404840508.jpg!510x400.jpg",
   "group": "板橋",
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-30",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-30",
@@ -7464,7 +6945,7 @@
   "social": false,
   "source": "永和-可租補",
   "firstSeen": "2026-11-30",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-30",
@@ -7489,12 +6970,12 @@
    "隨時可遷入",
    "可開伙"
   ],
-  "img": "https://img2.591.com.tw/house/2026/11/16/179478881794112105.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2026/11/16/179478881794112105.jpg!510x400.jpg",
   "group": "新莊",
   "social": false,
   "source": "新莊-可租補",
   "firstSeen": "2026-11-30",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-30",
@@ -7523,41 +7004,11 @@
   "social": true,
   "source": "板橋-社會住宅",
   "firstSeen": "2026-11-30",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-30",
     "price": 29000
-   }
-  ]
- },
- "22427762": {
-  "id": "22427762",
-  "title": "🏠可租補！★全新裝潢電梯3房",
-  "link": "https://rent.591.com.tw/22427762",
-  "price": 35000,
-  "priceText": "35,000 元/月",
-  "spec": "整層住家3房2廳31.9坪3F/7F",
-  "address": "天下一家新莊區-新泰路",
-  "distance": "距新莊541公尺",
-  "tags": [
-   "近捷運",
-   "新上架",
-   "租金補貼",
-   "可報稅",
-   "有電梯",
-   "隨時可遷入"
-  ],
-  "img": "https://img1.591.com.tw/house/2026/09/21/178998000356491603.png!510x400.png",
-  "group": "新莊",
-  "social": false,
-  "source": "新莊-可租補",
-  "firstSeen": "2026-11-30",
-  "lastSeen": "2026-12-02",
-  "priceHistory": [
-   {
-    "date": "2026-11-30",
-    "price": 35000
    }
   ]
  },
@@ -7583,7 +7034,7 @@
   "social": false,
   "source": "大同-可租補",
   "firstSeen": "2026-11-30",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-30",
@@ -7613,7 +7064,7 @@
   "social": true,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-30",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-30",
@@ -7638,12 +7089,12 @@
    "可報稅",
    "有電梯"
   ],
-  "img": "https://img2.591.com.tw/house/2026/11/29/179595072008183503.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2026/11/29/179595072008183503.jpg!510x400.jpg",
   "group": "新莊",
   "social": true,
   "source": "新莊-社會住宅",
   "firstSeen": "2026-11-30",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-30",
@@ -7673,7 +7124,7 @@
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-30",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-30",
@@ -7698,12 +7149,12 @@
    "可開伙",
    "免管理費"
   ],
-  "img": "https://img1.591.com.tw/house/2022/07/25/165874128329744706.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2022/07/25/165874128329744706.jpg!510x400.jpg",
   "group": "萬華",
   "social": true,
   "source": "萬華-可租補",
   "firstSeen": "2026-11-30",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-30",
@@ -7713,11 +7164,11 @@
  },
  "22429525": {
   "id": "22429525",
-  "title": "🏠社宅免服務費🔥可補貼可入籍，採光佳，家具可談",
+  "title": "🏠社宅免服務費🔥可補貼可入籍，2+1房，家具家電可談",
   "link": "https://rent.591.com.tw/22429525",
   "price": 31900,
   "priceText": "31,900 元/月",
-  "spec": "整層住家3房2廳42.3坪8F/16F",
+  "spec": "整層住家3房2廳30坪8F/16F",
   "address": "尚林苑永和區-安樂路",
   "distance": "距永安市場454公尺",
   "tags": [
@@ -7728,12 +7179,12 @@
    "租金補貼",
    "可報稅"
   ],
-  "img": "https://img2.591.com.tw/house/2026/11/05/179385833528679008.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2026/11/05/179385833528679008.jpg!510x400.jpg",
   "group": "永和",
   "social": true,
   "source": "永和-可租補",
   "firstSeen": "2026-11-30",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-30",
@@ -7758,12 +7209,12 @@
    "可報稅",
    "隨時可遷入"
   ],
-  "img": "https://img1.591.com.tw/house/2026/10/06/179125389101857400.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/10/06/179125389101857400.jpg!510x400.jpg",
   "group": "板橋",
   "social": true,
   "source": "板橋-社會住宅",
   "firstSeen": "2026-11-30",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-30",
@@ -7788,46 +7239,16 @@
    "可報稅",
    "拎包入住"
   ],
-  "img": "https://img2.591.com.tw/house/2026/11/28/179585931917745307.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2026/11/28/179585931917745307.jpg!510x400.jpg",
   "group": "板橋",
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-11-30",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-30",
     "price": 29000
-   }
-  ]
- },
- "22429817": {
-  "id": "22429817",
-  "title": "漢皇盛世捷運2＋1景觀戶｜含車位可租補入籍",
-  "link": "https://rent.591.com.tw/22429817",
-  "price": 45000,
-  "priceText": "45,000 元/月",
-  "spec": "整層住家3房2廳19.7坪18F/23F",
-  "address": "漢皇盛世永和區-永和路一段72巷",
-  "distance": "距景平414公尺",
-  "tags": [
-   "近捷運",
-   "新上架",
-   "租金補貼",
-   "有電梯",
-   "可開伙",
-   "有車位"
-  ],
-  "img": "https://img1.591.com.tw/house/2026/11/30/179602164279154801.jpg!510x400.jpg",
-  "group": "永和",
-  "social": false,
-  "source": "永和-可租補",
-  "firstSeen": "2026-11-30",
-  "lastSeen": "2026-12-02",
-  "priceHistory": [
-   {
-    "date": "2026-11-30",
-    "price": 45000
    }
   ]
  },
@@ -7848,12 +7269,12 @@
    "租金補貼",
    "隨時可遷入"
   ],
-  "img": "https://img2.591.com.tw/house/2026/11/30/179602177215678501.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2026/11/30/179602177215678501.jpg!510x400.jpg",
   "group": "板橋",
   "social": true,
   "source": "板橋-可租補",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-01",
@@ -7883,7 +7304,7 @@
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-01",
@@ -7908,12 +7329,12 @@
    "拎包入住",
    "有電梯"
   ],
-  "img": "https://img2.591.com.tw/house/2026/11/30/179602628686487905.png!510x400.png",
+  "img": "https://img1.591.com.tw/house/2026/11/30/179602628686487905.png!510x400.png",
   "group": "板橋",
   "social": true,
   "source": "板橋-社會住宅",
   "firstSeen": "2026-11-30",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-11-30",
@@ -7943,7 +7364,7 @@
   "social": true,
   "source": "板橋-可租補",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-01",
@@ -7968,12 +7389,12 @@
    "有電梯",
    "隨時可遷入"
   ],
-  "img": "https://img1.591.com.tw/house/2026/11/30/179603004784090105.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/11/30/179603004784090105.jpg!510x400.jpg",
   "group": "板橋",
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-01",
@@ -7983,7 +7404,7 @@
  },
  "22431507": {
   "id": "22431507",
-  "title": "昌明街靜巷低樓層2樓🌳3房2廳大空間🌳全新粉刷可租補",
+  "title": "已收訂，暫不帶看",
   "link": "https://rent.591.com.tw/22431507",
   "price": 26000,
   "priceText": "26,000 元/月",
@@ -7998,12 +7419,12 @@
    "可開伙",
    "免管理費"
   ],
-  "img": "https://img1.591.com.tw/video/cover/2026-11-30/3339398.png!1000x.water2.png",
+  "img": "https://img2.591.com.tw/video/cover/2026-11-30/3339398.png!1000x.water2.png",
   "group": "新莊",
   "social": true,
   "source": "新莊-社會住宅",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-01",
@@ -8028,12 +7449,12 @@
    "近商圈",
    "隨時可遷入"
   ],
-  "img": "https://img2.591.com.tw/house/2016/05/19/146365294089917102.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2016/05/19/146365294089917102.jpg!510x400.jpg",
   "group": "永和",
   "social": false,
   "source": "永和-可租補",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-01",
@@ -8063,7 +7484,7 @@
   "social": true,
   "source": "中正-社會住宅",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-01",
@@ -8088,12 +7509,12 @@
    "可報稅",
    "近商圈"
   ],
-  "img": "https://img2.591.com.tw/house/2026/11/30/179603588667324801.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2026/11/30/179603588667324801.jpg!510x400.jpg",
   "group": "板橋",
   "social": true,
   "source": "板橋-可租補",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-01",
@@ -8118,12 +7539,12 @@
    "可報稅",
    "近商圈"
   ],
-  "img": "https://img1.591.com.tw/house/2026/11/30/179603685858980109.jpg!fit.1000x.water2.jpg",
+  "img": "https://img2.591.com.tw/house/2026/11/30/179603685858980109.jpg!fit.1000x.water2.jpg",
   "group": "新莊",
   "social": false,
   "source": "新莊-可租補",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-01",
@@ -8153,11 +7574,41 @@
   "social": false,
   "source": "新莊-可租補",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-01",
     "price": 46999
+   }
+  ]
+ },
+ "22432520": {
+  "id": "22432520",
+  "title": "可寵🐱中正紀念堂｜電梯3房💖24管優選好屋",
+  "link": "https://rent.591.com.tw/22432520",
+  "price": 60000,
+  "priceText": "60,000 元/月",
+  "spec": "整層住家3房2廳30坪3F/12F",
+  "address": "石園新城中正區-信義路一段",
+  "distance": "距中正紀念堂599公尺",
+  "tags": [
+   "近捷運",
+   "新上架",
+   "租金補貼",
+   "拎包入住",
+   "近商圈",
+   "有電梯"
+  ],
+  "img": "https://img2.591.com.tw/house/2026/12/03/179627122106031403.jpg!510x400.jpg",
+  "group": "中正",
+  "social": false,
+  "source": "中正-可租補",
+  "firstSeen": "2026-12-04",
+  "lastSeen": "2026-12-04",
+  "priceHistory": [
+   {
+    "date": "2026-12-04",
+    "price": 60000
    }
   ]
  },
@@ -8178,12 +7629,12 @@
    "有電梯",
    "可開伙"
   ],
-  "img": "https://img2.591.com.tw/house/2026/11/30/179604061331583001.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2026/11/30/179604061331583001.jpg!510x400.jpg",
   "group": "萬華",
   "social": false,
   "source": "萬華-可租補",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-01",
@@ -8213,7 +7664,7 @@
   "social": false,
   "source": "永和-可租補",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-01",
@@ -8238,12 +7689,12 @@
    "社會住宅",
    "可報稅"
   ],
-  "img": "https://img2.591.com.tw/house/2026/11/26/179570610275896503.jpg!fit.1000x.water2.jpg",
+  "img": "https://img1.591.com.tw/house/2026/11/26/179570610275896503.jpg!fit.1000x.water2.jpg",
   "group": "板橋",
   "social": true,
   "source": "板橋-社會住宅",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-01",
@@ -8268,12 +7719,12 @@
    "近商圈",
    "隨時可遷入"
   ],
-  "img": "https://img2.591.com.tw/video/cover/2026-12-01/3339906.png!1000x.water2.png",
+  "img": "https://img1.591.com.tw/video/cover/2026-12-01/3339906.png!1000x.water2.png",
   "group": "板橋",
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-01",
@@ -8298,12 +7749,12 @@
    "有電梯",
    "可開伙"
   ],
-  "img": "https://img2.591.com.tw/house/2026/12/01/179609206631435509.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2026/12/01/179609206631435509.jpg!510x400.jpg",
   "group": "新莊",
   "social": true,
   "source": "新莊-社會住宅",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-01",
@@ -8328,12 +7779,12 @@
    "可報稅",
    "近商圈"
   ],
-  "img": "https://img1.591.com.tw/video/cover/2026-12-01/3340161.png!1000x.water2.png",
+  "img": "https://img2.591.com.tw/video/cover/2026-12-01/3340161.png!1000x.water2.png",
   "group": "萬華",
   "social": true,
   "source": "萬華-社會住宅",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-01",
@@ -8363,7 +7814,7 @@
   "social": false,
   "source": "永和-可租補",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-01",
@@ -8388,12 +7839,12 @@
    "近商圈",
    "隨時可遷入"
   ],
-  "img": "https://img2.591.com.tw/house/2026/12/01/179609752044665907.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2026/12/01/179609752044665907.jpg!510x400.jpg",
   "group": "板橋",
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-01",
@@ -8423,7 +7874,7 @@
   "social": true,
   "source": "中正-社會住宅",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-01",
@@ -8453,7 +7904,7 @@
   "social": true,
   "source": "板橋-社會住宅",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-01",
@@ -8478,12 +7929,12 @@
    "可開伙",
    "可養寵物"
   ],
-  "img": "https://img2.591.com.tw/house/2026/12/01/179610614026861503.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2026/12/01/179610614026861503.jpg!510x400.jpg",
   "group": "板橋",
   "social": true,
   "source": "板橋-社會住宅",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-01",
@@ -8513,7 +7964,7 @@
   "social": true,
   "source": "萬華-社會住宅",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-01",
@@ -8538,12 +7989,12 @@
    "可開伙",
    "可養寵物"
   ],
-  "img": "https://img1.591.com.tw/house/2026/12/01/179610720355805702.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/12/01/179610720355805702.jpg!510x400.jpg",
   "group": "萬華",
   "social": false,
   "source": "萬華-可租補",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-01",
@@ -8566,14 +8017,14 @@
    "租金補貼",
    "拎包入住",
    "隨時可遷入",
-   "免管理費"
+   "可開伙"
   ],
   "img": "https://img2.591.com.tw/house/2026/12/01/179611165293376407.jpg!510x400.jpg",
   "group": "永和",
   "social": false,
   "source": "永和-可租補",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-01",
@@ -8598,12 +8049,12 @@
    "拎包入住",
    "可開伙"
   ],
-  "img": "https://img2.591.com.tw/house/2026/12/01/179611296179029803.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2026/12/01/179611296179029803.jpg!510x400.jpg",
   "group": "板橋",
   "social": true,
   "source": "板橋-社會住宅",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-01",
@@ -8633,7 +8084,7 @@
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-01",
@@ -8658,12 +8109,12 @@
    "可報稅",
    "可開伙"
   ],
-  "img": "https://img2.591.com.tw/house/2026/12/01/179611605973393808.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2026/12/01/179611605973393808.jpg!510x400.jpg",
   "group": "板橋",
   "social": true,
   "source": "板橋-社會住宅",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-01",
@@ -8693,41 +8144,11 @@
   "social": false,
   "source": "永和-可租補",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-01",
     "price": 38000
-   }
-  ]
- },
- "22439159": {
-  "id": "22439159",
-  "title": "☑️聯合公園☑️副都心3房車☑️距捷運副都心站約800公尺",
-  "link": "https://rent.591.com.tw/22439159",
-  "price": 49800,
-  "priceText": "49,800 元/月",
-  "spec": "整層住家3房2廳46坪13F/21F",
-  "address": "永陞聯合公園新莊區-富貴路",
-  "distance": "距新莊副都心582公尺",
-  "tags": [
-   "新上架",
-   "租金補貼",
-   "可報稅",
-   "近商圈",
-   "有電梯",
-   "隨時可遷入"
-  ],
-  "img": "https://img1.591.com.tw/house/2024/06/20/171887651666621808.jpg!510x400.jpg",
-  "group": "新莊",
-  "social": false,
-  "source": "新莊-可租補",
-  "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-02",
-  "priceHistory": [
-   {
-    "date": "2026-12-01",
-    "price": 49800
    }
   ]
  },
@@ -8748,12 +8169,12 @@
    "有電梯",
    "隨時可遷入"
   ],
-  "img": "https://img2.591.com.tw/house/2026/12/01/179612411330487504.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2026/12/01/179612411330487504.jpg!510x400.jpg",
   "group": "新莊",
   "social": true,
   "source": "新莊-社會住宅",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-01",
@@ -8769,7 +8190,7 @@
   "priceText": "30,000 元/月",
   "spec": "整層住家3房2廳30坪5F/7F",
   "address": "新莊區-福壽街126號",
-  "distance": "距新北產業園區1128公尺",
+  "distance": "距新北產業園區1215公尺",
   "tags": [
    "屋主直租",
    "新上架",
@@ -8783,7 +8204,7 @@
   "social": false,
   "source": "新莊-可租補",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-01",
@@ -8808,12 +8229,12 @@
    "南北通透",
    "免管理費"
   ],
-  "img": "https://img1.591.com.tw/house/2026/12/01/179612742711470406.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/12/01/179612742711470406.jpg!510x400.jpg",
   "group": "大同",
   "social": false,
   "source": "大同-可租補",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-01",
@@ -8843,7 +8264,7 @@
   "social": true,
   "source": "板橋-可租補",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-01",
@@ -8866,14 +8287,14 @@
    "租金補貼",
    "拎包入住",
    "隨時可遷入",
-   "免管理費"
+   "可開伙"
   ],
   "img": "https://img2.591.com.tw/house/2026/12/01/179613868941904101.jpg!510x400.jpg",
   "group": "永和",
   "social": false,
   "source": "永和-可租補",
   "firstSeen": "2026-12-01",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-01",
@@ -8903,7 +8324,7 @@
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-02",
@@ -8933,7 +8354,7 @@
   "social": false,
   "source": "永和-可租補",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-02",
@@ -8963,7 +8384,7 @@
   "social": true,
   "source": "板橋-可租補",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-02",
@@ -8988,46 +8409,16 @@
    "隨時可遷入",
    "可開伙"
   ],
-  "img": "https://img1.591.com.tw/house/2026/12/02/179614716498575506.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/12/03/179630382951155604.jpg!510x400.jpg",
   "group": "板橋",
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-02",
     "price": 28500
-   }
-  ]
- },
- "22441067": {
-  "id": "22441067",
-  "title": "台北車站8分｜近京站｜長安西路｜垃圾代收｜可寵可租補優選好屋",
-  "link": "https://rent.591.com.tw/22441067",
-  "price": 37500,
-  "priceText": "37,500 元/月",
-  "spec": "整層住家3房1廳14坪3F/4F",
-  "address": "大同區-長安西路78巷4弄",
-  "distance": "距中山356公尺",
-  "tags": [
-   "影片賞屋",
-   "近捷運",
-   "新上架",
-   "租金補貼",
-   "可報稅",
-   "拎包入住"
-  ],
-  "img": "https://img1.591.com.tw/video/cover/2026-12-02/3341330.png!1000x.water2.png",
-  "group": "大同",
-  "social": false,
-  "source": "大同-可租補",
-  "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-02",
-  "priceHistory": [
-   {
-    "date": "2026-12-02",
-    "price": 37500
    }
   ]
  },
@@ -9048,12 +8439,12 @@
    "近商圈",
    "隨時可遷入"
   ],
-  "img": "https://img1.591.com.tw/house/2026/12/02/179615824588913200.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/12/02/179615824588913200.jpg!510x400.jpg",
   "group": "大同",
   "social": false,
   "source": "大同-可租補",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-02",
@@ -9061,9 +8452,39 @@
    }
   ]
  },
+ "22441151": {
+  "id": "22441151",
+  "title": "💥捷運東門🌸可寵、可租補戶籍⭐️電梯大3房，可附全新家具優選好屋",
+  "link": "https://rent.591.com.tw/22441151",
+  "price": 60000,
+  "priceText": "60,000 元/月",
+  "spec": "整層住家3房2廳40.7坪3F/12F",
+  "address": "石園新城中正區-信義路一段",
+  "distance": "距中正紀念堂597公尺",
+  "tags": [
+   "近捷運",
+   "新上架",
+   "租金補貼",
+   "可報稅",
+   "拎包入住",
+   "有電梯"
+  ],
+  "img": "https://img1.591.com.tw/house/2026/12/02/179616917309633704.jpg!510x400.jpg",
+  "group": "中正",
+  "social": false,
+  "source": "中正-可租補",
+  "firstSeen": "2026-12-04",
+  "lastSeen": "2026-12-04",
+  "priceHistory": [
+   {
+    "date": "2026-12-04",
+    "price": 60000
+   }
+  ]
+ },
  "22441534": {
   "id": "22441534",
-  "title": "社宅~板橋仁愛新村一樓3房美寓",
+  "title": "社宅~可租補❤️遠東通訊園區❤️仁愛新村一樓3房美寓",
   "link": "https://rent.591.com.tw/22441534",
   "price": 24000,
   "priceText": "24,000 元/月",
@@ -9078,46 +8499,16 @@
    "可報稅",
    "隨時可遷入"
   ],
-  "img": "https://img1.591.com.tw/house/2026/12/02/179617642306649505.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/12/02/179617642306649505.jpg!510x400.jpg",
   "group": "板橋",
   "social": true,
   "source": "板橋-社會住宅",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-02",
     "price": 24000
-   }
-  ]
- },
- "22441645": {
-  "id": "22441645",
-  "title": "幸福捷運*漢寶幸福綻3房車*含管*",
-  "link": "https://rent.591.com.tw/22441645",
-  "price": 68000,
-  "priceText": "68,000 元/月",
-  "spec": "整層住家3房2廳25.7坪8F/15F",
-  "address": "漢寶幸福綻新莊區-幸福東路",
-  "distance": "距頭前派出所359公尺",
-  "tags": [
-   "新上架",
-   "租金補貼",
-   "有電梯",
-   "隨時可遷入",
-   "可開伙",
-   "有車位"
-  ],
-  "img": "https://img1.591.com.tw/house/2026/11/17/179489874458820709.jpg!510x400.jpg",
-  "group": "新莊",
-  "social": false,
-  "source": "新莊-可租補",
-  "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-02",
-  "priceHistory": [
-   {
-    "date": "2026-12-02",
-    "price": 68000
    }
   ]
  },
@@ -9143,7 +8534,7 @@
   "social": true,
   "source": "新莊-社會住宅",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-02",
@@ -9173,7 +8564,7 @@
   "social": false,
   "source": "新莊-可租補",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-02",
@@ -9198,46 +8589,16 @@
    "可報稅",
    "隨時可遷入"
   ],
-  "img": "https://img1.591.com.tw/house/2024/03/26/171142053008327902.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2024/03/26/171142053008327902.jpg!510x400.jpg",
   "group": "新莊",
   "social": true,
   "source": "新莊-可租補",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-02",
     "price": 27000
-   }
-  ]
- },
- "22442520": {
-  "id": "22442520",
-  "title": "喬陽社宅｜新埔捷運步行3分鐘｜免服務費、仲介費｜可申請租補優選好屋",
-  "link": "https://rent.591.com.tw/22442520",
-  "price": 28000,
-  "priceText": "28,000 元/月",
-  "spec": "整層住家3房2廳24.8坪5F/5F",
-  "address": "板橋區-光武街",
-  "distance": "距新埔民生100公尺",
-  "tags": [
-   "影片賞屋",
-   "近捷運",
-   "新上架",
-   "免服務費",
-   "社會住宅",
-   "可報稅"
-  ],
-  "img": "https://img1.591.com.tw/video/cover/2026-12-02/3341573.png!1000x.water2.png",
-  "group": "板橋",
-  "social": true,
-  "source": "板橋-社會住宅",
-  "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-02",
-  "priceHistory": [
-   {
-    "date": "2026-12-02",
-    "price": 28000
    }
   ]
  },
@@ -9262,7 +8623,7 @@
   "social": true,
   "source": "板橋-社會住宅",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-02",
@@ -9287,12 +8648,12 @@
    "隨時可遷入",
    "可開伙"
   ],
-  "img": "https://img1.591.com.tw/house/2026/11/30/179603541644311301.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/11/30/179603541644311301.jpg!510x400.jpg",
   "group": "板橋",
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-02",
@@ -9317,12 +8678,12 @@
    "可報稅",
    "拎包入住"
   ],
-  "img": "https://img1.591.com.tw/house/2026/11/28/179585931923816405.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/11/28/179585931923816405.jpg!510x400.jpg",
   "group": "板橋",
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-02",
@@ -9347,12 +8708,12 @@
    "拎包入住",
    "隨時可遷入"
   ],
-  "img": "https://img2.591.com.tw/house/2026/12/02/179618904584064303.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2026/12/02/179618904584064303.jpg!510x400.jpg",
   "group": "永和",
   "social": true,
   "source": "永和-社會住宅",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-02",
@@ -9377,12 +8738,12 @@
    "隨時可遷入",
    "可開伙"
   ],
-  "img": "https://img2.591.com.tw/house/2026/10/12/179180844137380907.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2026/10/12/179180844137380907.jpg!510x400.jpg",
   "group": "新莊",
   "social": true,
   "source": "新莊-社會住宅",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-02",
@@ -9407,12 +8768,12 @@
    "可開伙",
    "有車位"
   ],
-  "img": "https://img1.591.com.tw/house/2026/12/02/179620444012593706.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/12/02/179620444012593706.jpg!510x400.jpg",
   "group": "板橋",
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-02",
@@ -9442,7 +8803,7 @@
   "social": false,
   "source": "中正-可租補",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-02",
@@ -9471,7 +8832,7 @@
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-02",
@@ -9501,7 +8862,7 @@
   "social": false,
   "source": "新莊-可租補",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-02",
@@ -9531,7 +8892,7 @@
   "social": false,
   "source": "永和-可租補",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-02",
@@ -9541,7 +8902,7 @@
  },
  "22446879": {
   "id": "22446879",
-  "title": "👋江子翠可租補🏠三房美寓🤙🏻",
+  "title": "🎶江子翠可租補🏠三房美寓🎶優選好屋",
   "link": "https://rent.591.com.tw/22446879",
   "price": 33500,
   "priceText": "33,500 元/月",
@@ -9556,12 +8917,12 @@
    "可開伙",
    "免管理費"
   ],
-  "img": "https://img1.591.com.tw/house/2026/10/31/179342626911028102.jpg!510x400.jpg",
+  "img": "https://img2.591.com.tw/house/2026/10/31/179342626911028102.jpg!510x400.jpg",
   "group": "板橋",
   "social": false,
   "source": "板橋-可租補",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-02",
@@ -9586,12 +8947,12 @@
    "隨時可遷入",
    "可開伙"
   ],
-  "img": "https://img2.591.com.tw/house/2026/10/16/179212433391951206.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2026/10/16/179212433391951206.jpg!510x400.jpg",
   "group": "板橋",
   "social": true,
   "source": "板橋-社會住宅",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-02",
@@ -9616,12 +8977,12 @@
    "隨時可遷入",
    "可開伙"
   ],
-  "img": "https://img2.591.com.tw/house/2026/12/02/179621906763489703.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2026/12/02/179621906763489703.jpg!510x400.jpg",
   "group": "萬華",
   "social": true,
   "source": "萬華-可租補",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-02",
@@ -9646,12 +9007,12 @@
    "可報稅",
    "有電梯"
   ],
-  "img": "https://img2.591.com.tw/house/2026/12/02/179622013071097107.jpg!510x400.jpg",
+  "img": "https://img1.591.com.tw/house/2026/12/02/179622013071097107.jpg!510x400.jpg",
   "group": "永和",
   "social": true,
   "source": "永和-可租補",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-02",
@@ -9676,12 +9037,12 @@
    "可報稅",
    "可開伙"
   ],
-  "img": "https://img1.591.com.tw/house/2026/12/02/179622220251555004.jpg!fit.1000x.water2.jpg",
+  "img": "https://img2.591.com.tw/house/2026/12/02/179622220251555004.jpg!fit.1000x.water2.jpg",
   "group": "板橋",
   "social": true,
   "source": "板橋-社會住宅",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-02",
@@ -9696,7 +9057,7 @@
   "price": 25000,
   "priceText": "25,000 元/月",
   "spec": "整層住家3房2廳29坪3F/5F",
-  "address": "永和區-仁愛路352巷122弄43號",
+  "address": "永和區-仁愛路352巷122弄",
   "distance": "距中和1045公尺",
   "tags": [
    "新上架",
@@ -9711,11 +9072,820 @@
   "social": true,
   "source": "永和-社會住宅",
   "firstSeen": "2026-12-02",
-  "lastSeen": "2026-12-02",
+  "lastSeen": "2026-12-04",
   "priceHistory": [
    {
     "date": "2026-12-02",
     "price": 25000
+   }
+  ]
+ },
+ "22448071": {
+  "id": "22448071",
+  "title": "💎新莊副都心✨三房兩廳✨事業加速器✨24H管理優選好屋",
+  "link": "https://rent.591.com.tw/22448071",
+  "price": 110000,
+  "priceText": "110,000 元/月",
+  "spec": "整層住家3房2廳50坪12F/15F",
+  "address": "新莊區-富貴路",
+  "distance": "距新北產業園區872公尺",
+  "tags": [
+   "新上架",
+   "租金補貼",
+   "可報稅",
+   "拎包入住",
+   "近商圈",
+   "有電梯"
+  ],
+  "img": "https://img1.591.com.tw/house/2026/10/17/179219803036974709.jpg!510x400.jpg",
+  "group": "新莊",
+  "social": false,
+  "source": "新莊-可租補",
+  "firstSeen": "2026-12-04",
+  "lastSeen": "2026-12-04",
+  "priceHistory": [
+   {
+    "date": "2026-12-04",
+    "price": 110000
+   }
+  ]
+ },
+ "22448149": {
+  "id": "22448149",
+  "title": "廿一社宅：近板橋車站・國光全聯｜客餐廳寬敞・溫馨家庭宅",
+  "link": "https://rent.591.com.tw/22448149",
+  "price": 25000,
+  "priceText": "25,000 元/月",
+  "spec": "整層住家3房2廳37.5坪2F/7F",
+  "address": "上上座華廈板橋區-中正路236巷",
+  "distance": "距板橋702公尺",
+  "tags": [
+   "近捷運",
+   "新上架",
+   "免服務費",
+   "社會住宅",
+   "可報稅",
+   "有電梯"
+  ],
+  "img": "https://img1.591.com.tw/house/2026/12/03/179625890733561601.jpg!510x400.jpg",
+  "group": "板橋",
+  "social": true,
+  "source": "板橋-社會住宅",
+  "firstSeen": "2026-12-04",
+  "lastSeen": "2026-12-04",
+  "priceHistory": [
+   {
+    "date": "2026-12-04",
+    "price": 25000
+   }
+  ]
+ },
+ "22448936": {
+  "id": "22448936",
+  "title": "豪宅阿亮~板橋新埔站好租客家庭優選3房優選好屋",
+  "link": "https://rent.591.com.tw/22448936",
+  "price": 38000,
+  "priceText": "38,000 元/月",
+  "spec": "整層住家3房2廳36.8坪10F/12F",
+  "address": "藍天綠第板橋區-民生路二段",
+  "distance": "距新埔500公尺",
+  "tags": [
+   "近捷運",
+   "新上架",
+   "租金補貼",
+   "可報稅",
+   "拎包入住",
+   "有電梯"
+  ],
+  "img": "https://img1.591.com.tw/house/2026/10/02/179091429096567801.jpg!510x400.jpg",
+  "group": "板橋",
+  "social": false,
+  "source": "板橋-可租補",
+  "firstSeen": "2026-12-04",
+  "lastSeen": "2026-12-04",
+  "priceHistory": [
+   {
+    "date": "2026-12-04",
+    "price": 38000
+   }
+  ]
+ },
+ "22449153": {
+  "id": "22449153",
+  "title": "🔥北漂首選過橋即北市｜整層住家｜可租補可寵｜含垃圾代收",
+  "link": "https://rent.591.com.tw/22449153",
+  "price": 37000,
+  "priceText": "37,000 元/月",
+  "spec": "整層住家3房1廳26.3坪4F/4F",
+  "address": "板橋區-仁化街",
+  "distance": "距江子翠站531公尺",
+  "tags": [
+   "近捷運",
+   "新上架",
+   "租金補貼",
+   "可報稅",
+   "隨時可遷入",
+   "可開伙"
+  ],
+  "img": "https://img1.591.com.tw/house/2026/10/02/179093670673626100.jpg!510x400.jpg",
+  "group": "板橋",
+  "social": false,
+  "source": "板橋-可租補",
+  "firstSeen": "2026-12-04",
+  "lastSeen": "2026-12-04",
+  "priceHistory": [
+   {
+    "date": "2026-12-04",
+    "price": 37000
+   }
+  ]
+ },
+ "22449548": {
+  "id": "22449548",
+  "title": "近捷運板新【超值3房2衛】可補助★可寵物★房皆有窗優選好屋",
+  "link": "https://rent.591.com.tw/22449548",
+  "price": 34999,
+  "priceText": "34,999 元/月",
+  "spec": "整層住家3房2廳37坪2F/4F",
+  "address": "板橋區-漢生東路",
+  "distance": "距板橋264公尺",
+  "tags": [
+   "近捷運",
+   "新上架",
+   "租金補貼",
+   "近商圈",
+   "隨時可遷入",
+   "可開伙"
+  ],
+  "img": "https://img2.591.com.tw/house/2026/11/02/179361164865504206.jpg!510x400.jpg",
+  "group": "板橋",
+  "social": false,
+  "source": "板橋-可租補",
+  "firstSeen": "2026-12-04",
+  "lastSeen": "2026-12-04",
+  "priceHistory": [
+   {
+    "date": "2026-12-04",
+    "price": 34999
+   }
+  ]
+ },
+ "22450105": {
+  "id": "22450105",
+  "title": "星鴻社宅/板橋車站三鐵共構步行7分鐘！百萬裝潢三房兩衛優選好屋",
+  "link": "https://rent.591.com.tw/22450105",
+  "price": 35000,
+  "priceText": "35,000 元/月",
+  "spec": "整層住家3房1廳34.9坪3F/5F",
+  "address": "板橋區-長安街25巷11弄",
+  "distance": "距板橋608公尺",
+  "tags": [
+   "近捷運",
+   "新上架",
+   "免服務費",
+   "社會住宅",
+   "可報稅",
+   "近商圈"
+  ],
+  "img": "https://img2.591.com.tw/house/2026/10/15/179206463120723806.jpg!510x400.jpg",
+  "group": "板橋",
+  "social": true,
+  "source": "板橋-社會住宅",
+  "firstSeen": "2026-12-04",
+  "lastSeen": "2026-12-04",
+  "priceHistory": [
+   {
+    "date": "2026-12-04",
+    "price": 35000
+   }
+  ]
+ },
+ "22450203": {
+  "id": "22450203",
+  "title": "近豐年國小◆超值3房◆可租補可停機車★採光",
+  "link": "https://rent.591.com.tw/22450203",
+  "price": 19999,
+  "priceText": "19,999 元/月",
+  "spec": "整層住家3房2廳30坪1F/5F",
+  "address": "新莊區-新莊路649巷",
+  "distance": "距新莊728公尺",
+  "tags": [
+   "近捷運",
+   "新上架",
+   "租金補貼",
+   "隨時可遷入",
+   "可開伙",
+   "免管理費"
+  ],
+  "img": "https://img1.591.com.tw/house/2026/11/17/179491584857392504.jpg!510x400.jpg",
+  "group": "新莊",
+  "social": false,
+  "source": "新莊-可租補",
+  "firstSeen": "2026-12-04",
+  "lastSeen": "2026-12-04",
+  "priceHistory": [
+   {
+    "date": "2026-12-04",
+    "price": 19999
+   }
+  ]
+ },
+ "22450288": {
+  "id": "22450288",
+  "title": "可租補#可入籍#膝蓋救星美三房",
+  "link": "https://rent.591.com.tw/22450288",
+  "price": 26000,
+  "priceText": "26,000 元/月",
+  "spec": "整層住家3房1廳25.1坪2F/5F",
+  "address": "板橋區-長江路一段48巷2弄7號",
+  "distance": "距新海抽水站(板殯)293公尺",
+  "tags": [
+   "新上架",
+   "免服務費",
+   "社會住宅",
+   "可報稅",
+   "隨時可遷入",
+   "可開伙"
+  ],
+  "img": "https://img1.591.com.tw/house/2026/10/13/179186595418485600.jpg!510x400.jpg",
+  "group": "板橋",
+  "social": true,
+  "source": "板橋-社會住宅",
+  "firstSeen": "2026-12-04",
+  "lastSeen": "2026-12-04",
+  "priceHistory": [
+   {
+    "date": "2026-12-04",
+    "price": 26000
+   }
+  ]
+ },
+ "22450297": {
+  "id": "22450297",
+  "title": "#近捷運站#可租補#可入籍#大三房優選好屋",
+  "link": "https://rent.591.com.tw/22450297",
+  "price": 25000,
+  "priceText": "25,000 元/月",
+  "spec": "整層住家3房2廳25.6坪4F/5F",
+  "address": "板橋區-長江路一段",
+  "distance": "距新埔民生696公尺",
+  "tags": [
+   "近捷運",
+   "新上架",
+   "免服務費",
+   "社會住宅",
+   "可報稅",
+   "隨時可遷入"
+  ],
+  "img": "https://img1.591.com.tw/house/2026/08/20/178720253521977900.jpg!510x400.jpg",
+  "group": "板橋",
+  "social": true,
+  "source": "板橋-社會住宅",
+  "firstSeen": "2026-12-04",
+  "lastSeen": "2026-12-04",
+  "priceHistory": [
+   {
+    "date": "2026-12-04",
+    "price": 25000
+   }
+  ]
+ },
+ "22450599": {
+  "id": "22450599",
+  "title": "喬陽社宅可租補3房2廳⁕申請補助⁕免服務費⁕",
+  "link": "https://rent.591.com.tw/22450599",
+  "price": 21000,
+  "priceText": "21,000 元/月",
+  "spec": "整層住家3房2廳21坪4F/4F",
+  "address": "板橋區-大觀路二段",
+  "distance": "距亞東醫院730公尺",
+  "tags": [
+   "近捷運",
+   "新上架",
+   "免服務費",
+   "社會住宅",
+   "租金補貼",
+   "可報稅"
+  ],
+  "img": "https://img1.591.com.tw/house/2026/12/03/179627787774454109.jpg!510x400.jpg",
+  "group": "板橋",
+  "social": true,
+  "source": "板橋-可租補",
+  "firstSeen": "2026-12-04",
+  "lastSeen": "2026-12-04",
+  "priceHistory": [
+   {
+    "date": "2026-12-04",
+    "price": 21000
+   }
+  ]
+ },
+ "22452037": {
+  "id": "22452037",
+  "title": "(社會住宅)文化路大三房-免服務費-可寵",
+  "link": "https://rent.591.com.tw/22452037",
+  "price": 30000,
+  "priceText": "30,000 元/月",
+  "spec": "整層住家3房2廳34.3坪4F/5F",
+  "address": "永和區-文化路90巷32弄",
+  "distance": "距頂溪395公尺",
+  "tags": [
+   "近捷運",
+   "新上架",
+   "免服務費",
+   "社會住宅",
+   "可報稅",
+   "隨時可遷入"
+  ],
+  "img": "https://img2.591.com.tw/house/2026/08/31/178816035388412801.jpg!510x400.jpg",
+  "group": "永和",
+  "social": true,
+  "source": "永和-社會住宅",
+  "firstSeen": "2026-12-04",
+  "lastSeen": "2026-12-04",
+  "priceHistory": [
+   {
+    "date": "2026-12-04",
+    "price": 30000
+   }
+  ]
+ },
+ "22452067": {
+  "id": "22452067",
+  "title": "【社宅】頂溪成家亮麗三房~",
+  "link": "https://rent.591.com.tw/22452067",
+  "price": 30000,
+  "priceText": "30,000 元/月",
+  "spec": "整層住家3房2廳34.3坪4F/5F",
+  "address": "永和區-文化路90巷32弄",
+  "distance": "距頂溪395公尺",
+  "tags": [
+   "近捷運",
+   "新上架",
+   "免服務費",
+   "社會住宅",
+   "可報稅",
+   "隨時可遷入"
+  ],
+  "img": "https://img1.591.com.tw/house/2026/12/03/179628685371006106.jpg!510x400.jpg",
+  "group": "永和",
+  "social": true,
+  "source": "永和-社會住宅",
+  "firstSeen": "2026-12-04",
+  "lastSeen": "2026-12-04",
+  "priceHistory": [
+   {
+    "date": "2026-12-04",
+    "price": 30000
+   }
+  ]
+ },
+ "22452078": {
+  "id": "22452078",
+  "title": "社宅免服務費!🏠永和仁愛路溫馨美寓🍎三房雙陽台🍎可養寵",
+  "link": "https://rent.591.com.tw/22452078",
+  "price": 25000,
+  "priceText": "25,000 元/月",
+  "spec": "整層住家3房2廳29.8坪3F/5F",
+  "address": "永和區-仁愛路352巷122弄",
+  "distance": "距中和1045公尺",
+  "tags": [
+   "新上架",
+   "免服務費",
+   "社會住宅",
+   "可報稅",
+   "可開伙",
+   "可養寵物"
+  ],
+  "img": "https://img1.591.com.tw/house/2026/12/03/179628691554010702.jpg!510x400.jpg",
+  "group": "永和",
+  "social": true,
+  "source": "永和-社會住宅",
+  "firstSeen": "2026-12-04",
+  "lastSeen": "2026-12-04",
+  "priceHistory": [
+   {
+    "date": "2026-12-04",
+    "price": 25000
+   }
+  ]
+ },
+ "22452125": {
+  "id": "22452125",
+  "title": "屋主自租新泰美捷運走路8分鐘精緻電梯三房含平車",
+  "link": "https://rent.591.com.tw/22452125",
+  "price": 32000,
+  "priceText": "32,000 元/月",
+  "spec": "其他3房1廳14.7坪6F/14F",
+  "address": "新泰美新莊區-中環路二段",
+  "distance": "距大有巴士新莊站312公尺",
+  "tags": [
+   "新上架",
+   "免服務費",
+   "租金補貼",
+   "近商圈",
+   "有電梯",
+   "隨時可遷入"
+  ],
+  "img": "https://img2.591.com.tw/house/2026/12/03/179628748663318708.jpg!510x400.jpg",
+  "group": "新莊",
+  "social": false,
+  "source": "新莊-可租補",
+  "firstSeen": "2026-12-04",
+  "lastSeen": "2026-12-04",
+  "priceHistory": [
+   {
+    "date": "2026-12-04",
+    "price": 32000
+   }
+  ]
+ },
+ "22452294": {
+  "id": "22452294",
+  "title": "福和國中溫馨宅可租補免服務費",
+  "link": "https://rent.591.com.tw/22452294",
+  "price": 29500,
+  "priceText": "29,500 元/月",
+  "spec": "整層住家3房1廳27坪4F/4F",
+  "address": "永和區-永利路81巷",
+  "distance": "距永利路站[新巴士]416公尺",
+  "tags": [
+   "新上架",
+   "社會住宅",
+   "租金補貼",
+   "可報稅",
+   "拎包入住",
+   "隨時可遷入"
+  ],
+  "img": "https://img2.591.com.tw/house/2026/12/03/179628817878748408.jpg!510x400.jpg",
+  "group": "永和",
+  "social": true,
+  "source": "永和-可租補",
+  "firstSeen": "2026-12-04",
+  "lastSeen": "2026-12-04",
+  "priceHistory": [
+   {
+    "date": "2026-12-04",
+    "price": 29500
+   }
+  ]
+ },
+ "22452736": {
+  "id": "22452736",
+  "title": "大橋頭住辦巷內金店面天然瓦斯可雙補助",
+  "link": "https://rent.591.com.tw/22452736",
+  "price": 43000,
+  "priceText": "43,000 元/月",
+  "spec": "整層住家3房2廳15坪1F/4F",
+  "address": "大同區-重慶北路三段152巷",
+  "distance": "距民族重慶路口58公尺",
+  "tags": [
+   "近捷運",
+   "新上架",
+   "租金補貼",
+   "可報稅",
+   "隨時可遷入",
+   "可開伙"
+  ],
+  "img": "https://img1.591.com.tw/house/2026/05/20/177926037961534105.jpg!510x400.jpg",
+  "group": "大同",
+  "social": false,
+  "source": "大同-可租補",
+  "firstSeen": "2026-12-04",
+  "lastSeen": "2026-12-04",
+  "priceHistory": [
+   {
+    "date": "2026-12-04",
+    "price": 43000
+   }
+  ]
+ },
+ "22452980": {
+  "id": "22452980",
+  "title": "萬華區青年公園整層住家可租補-品宜居方老師👍👍",
+  "link": "https://rent.591.com.tw/22452980",
+  "price": 45000,
+  "priceText": "45,000 元/月",
+  "spec": "整層住家3房1廳23.5坪6F/12F",
+  "address": "萬華區-青年路",
+  "distance": "距南機場公寓364公尺",
+  "tags": [
+   "新上架",
+   "租金補貼",
+   "拎包入住",
+   "有電梯",
+   "隨時可遷入",
+   "可開伙"
+  ],
+  "img": "https://img2.591.com.tw/house/2026/12/03/179629372901509802.jpg!510x400.jpg",
+  "group": "萬華",
+  "social": false,
+  "source": "萬華-可租補",
+  "firstSeen": "2026-12-04",
+  "lastSeen": "2026-12-04",
+  "priceHistory": [
+   {
+    "date": "2026-12-04",
+    "price": 45000
+   }
+  ]
+ },
+ "22453251": {
+  "id": "22453251",
+  "title": "幸福捷運*漢寶幸福綻3房車*含管*",
+  "link": "https://rent.591.com.tw/22453251",
+  "price": 68000,
+  "priceText": "68,000 元/月",
+  "spec": "整層住家3房2廳25.7坪8F/15F",
+  "address": "漢寶幸福綻新莊區-幸福東路",
+  "distance": "距頭前派出所359公尺",
+  "tags": [
+   "新上架",
+   "租金補貼",
+   "有電梯",
+   "隨時可遷入",
+   "可開伙",
+   "有車位"
+  ],
+  "img": "https://img2.591.com.tw/house/2026/11/17/179489874458820709.jpg!510x400.jpg",
+  "group": "新莊",
+  "social": false,
+  "source": "新莊-可租補",
+  "firstSeen": "2026-12-04",
+  "lastSeen": "2026-12-04",
+  "priceHistory": [
+   {
+    "date": "2026-12-04",
+    "price": 68000
+   }
+  ]
+ },
+ "22453358": {
+  "id": "22453358",
+  "title": "圖書館對面，生活機能方便。可開伙",
+  "link": "https://rent.591.com.tw/22453358",
+  "price": 28000,
+  "priceText": "28,000 元/月",
+  "spec": "整層住家3房1廳25坪4F/5F",
+  "address": "中正區-金門街12巷1弄",
+  "distance": "距古亭461公尺",
+  "tags": [
+   "屋主直租",
+   "近捷運",
+   "新上架",
+   "租金補貼",
+   "拎包入住",
+   "隨時可遷入"
+  ],
+  "img": "https://img1.591.com.tw/house/2026/12/03/179629772281977502.jpg!510x400.jpg",
+  "group": "中正",
+  "social": false,
+  "source": "中正-可租補",
+  "firstSeen": "2026-12-04",
+  "lastSeen": "2026-12-04",
+  "priceHistory": [
+   {
+    "date": "2026-12-04",
+    "price": 28000
+   }
+  ]
+ },
+ "22453438": {
+  "id": "22453438",
+  "title": "🏠國慶路．電梯大樓三房🏠",
+  "link": "https://rent.591.com.tw/22453438",
+  "price": 33000,
+  "priceText": "33,000 元/月",
+  "spec": "整層住家3房2廳34.5坪2F/12F",
+  "address": "重慶台北板橋區-國慶路194號",
+  "distance": "距板橋後站287公尺",
+  "tags": [
+   "新上架",
+   "免服務費",
+   "社會住宅",
+   "可報稅",
+   "有電梯",
+   "隨時可遷入"
+  ],
+  "img": "https://img1.591.com.tw/house/2026/12/03/179629944446389207.jpg!510x400.jpg",
+  "group": "板橋",
+  "social": true,
+  "source": "板橋-社會住宅",
+  "firstSeen": "2026-12-04",
+  "lastSeen": "2026-12-04",
+  "priceHistory": [
+   {
+    "date": "2026-12-04",
+    "price": 33000
+   }
+  ]
+ },
+ "22453502": {
+  "id": "22453502",
+  "title": "新莊歐洲村高樓層溫潤三房雙衛+平面車位(可以申請租屋補助)",
+  "link": "https://rent.591.com.tw/22453502",
+  "price": 43800,
+  "priceText": "43,800 元/月",
+  "spec": "整層住家3房2廳22.3坪11F/12F",
+  "address": "台北君悅路易區新莊區-立信一街",
+  "distance": "距大有巴士新莊站309公尺",
+  "tags": [
+   "新上架",
+   "租金補貼",
+   "拎包入住",
+   "有電梯",
+   "隨時可遷入",
+   "可開伙"
+  ],
+  "img": "https://img1.591.com.tw/house/2026/12/03/179630014500620406.jpg!510x400.jpg",
+  "group": "新莊",
+  "social": false,
+  "source": "新莊-可租補",
+  "firstSeen": "2026-12-04",
+  "lastSeen": "2026-12-04",
+  "priceHistory": [
+   {
+    "date": "2026-12-04",
+    "price": 43800
+   }
+  ]
+ },
+ "22454236": {
+  "id": "22454236",
+  "title": "☑️聯合公園☑️副都心3房車☑️距捷運副都心站約800公尺",
+  "link": "https://rent.591.com.tw/22454236",
+  "price": 49800,
+  "priceText": "49,800 元/月",
+  "spec": "整層住家3房2廳46坪13F/21F",
+  "address": "永陞聯合公園新莊區-富貴路",
+  "distance": "距新莊副都心582公尺",
+  "tags": [
+   "新上架",
+   "租金補貼",
+   "可報稅",
+   "近商圈",
+   "有電梯",
+   "隨時可遷入"
+  ],
+  "img": "https://img2.591.com.tw/house/2024/06/20/171887651666621808.jpg!510x400.jpg",
+  "group": "新莊",
+  "social": false,
+  "source": "新莊-可租補",
+  "firstSeen": "2026-12-04",
+  "lastSeen": "2026-12-04",
+  "priceHistory": [
+   {
+    "date": "2026-12-04",
+    "price": 49800
+   }
+  ]
+ },
+ "22454456": {
+  "id": "22454456",
+  "title": "新莊思源路｜大空間三房公寓｜租金只要$25,000！",
+  "link": "https://rent.591.com.tw/22454456",
+  "price": 25000,
+  "priceText": "25,000 元/月",
+  "spec": "整層住家3房2廳30坪2F/5F",
+  "address": "新莊區-思源路419巷1弄11號",
+  "distance": "距新北產業園區1029公尺",
+  "tags": [
+   "新上架",
+   "免服務費",
+   "社會住宅",
+   "可開伙",
+   "可養寵物"
+  ],
+  "img": "https://img2.591.com.tw/house/2026/12/03/179631211047245206.jpg!510x400.jpg",
+  "group": "新莊",
+  "social": true,
+  "source": "新莊-社會住宅",
+  "firstSeen": "2026-12-04",
+  "lastSeen": "2026-12-04",
+  "priceHistory": [
+   {
+    "date": "2026-12-04",
+    "price": 25000
+   }
+  ]
+ },
+ "22454676": {
+  "id": "22454676",
+  "title": "永和🏠租補戶籍❤️天然瓦斯✅變頻冷氣✨間間開窗採光通風優選好屋",
+  "link": "https://rent.591.com.tw/22454676",
+  "price": 29500,
+  "priceText": "29,500 元/月",
+  "spec": "整層住家3房2廳25.4坪4F/4F",
+  "address": "永和區-永利路81巷18弄",
+  "distance": "距永利路站[新巴士]420公尺",
+  "tags": [
+   "新上架",
+   "租金補貼",
+   "拎包入住",
+   "近商圈",
+   "隨時可遷入",
+   "可開伙"
+  ],
+  "img": "https://img2.591.com.tw/house/2026/12/04/179631670372374803.jpg!510x400.jpg",
+  "group": "永和",
+  "social": false,
+  "source": "永和-可租補",
+  "firstSeen": "2026-12-04",
+  "lastSeen": "2026-12-04",
+  "priceHistory": [
+   {
+    "date": "2026-12-04",
+    "price": 29500
+   }
+  ]
+ },
+ "22454800": {
+  "id": "22454800",
+  "title": "板橋3房2廳1.5衛浴(鄰近市府廣場)",
+  "link": "https://rent.591.com.tw/22454800",
+  "price": 32000,
+  "priceText": "32,000 元/月",
+  "spec": "整層住家3房2廳30坪1F/4F",
+  "address": "板橋區-介壽街84巷27號",
+  "distance": "距板新478公尺",
+  "tags": [
+   "屋主直租",
+   "近捷運",
+   "新上架",
+   "社會住宅",
+   "租金補貼",
+   "可報稅"
+  ],
+  "img": "https://img1.591.com.tw/house/2026/10/16/179213499468314008.jpg!510x400.jpg",
+  "group": "板橋",
+  "social": true,
+  "source": "板橋-可租補",
+  "firstSeen": "2026-12-04",
+  "lastSeen": "2026-12-04",
+  "priceHistory": [
+   {
+    "date": "2026-12-04",
+    "price": 32000
+   }
+  ]
+ },
+ "22454864": {
+  "id": "22454864",
+  "title": "永安市場🚝租補入籍❤️變頻冷氣✅空間大👍家庭首選優選好屋",
+  "link": "https://rent.591.com.tw/22454864",
+  "price": 29500,
+  "priceText": "29,500 元/月",
+  "spec": "整層住家3房2廳25.4坪4F/4F",
+  "address": "永和區-永利路81巷18弄",
+  "distance": "距永利路站[新巴士]420公尺",
+  "tags": [
+   "新上架",
+   "租金補貼",
+   "可報稅",
+   "拎包入住",
+   "近商圈",
+   "隨時可遷入"
+  ],
+  "img": "https://img2.591.com.tw/house/2026/12/04/179632391992064101.jpg!510x400.jpg",
+  "group": "永和",
+  "social": false,
+  "source": "永和-可租補",
+  "firstSeen": "2026-12-04",
+  "lastSeen": "2026-12-04",
+  "priceHistory": [
+   {
+    "date": "2026-12-04",
+    "price": 29500
+   }
+  ]
+ },
+ "22454967": {
+  "id": "22454967",
+  "title": "溫馨學區整層宅(可申請政府租屋補貼)優選好屋",
+  "link": "https://rent.591.com.tw/22454967",
+  "price": 29500,
+  "priceText": "29,500 元/月",
+  "spec": "整層住家3房2廳20坪2F/4F",
+  "address": "板橋區-重慶路155巷",
+  "distance": "距府中捷運站600公尺",
+  "tags": [
+   "屋主直租",
+   "近捷運",
+   "新上架",
+   "租金補貼",
+   "拎包入住",
+   "近商圈"
+  ],
+  "img": "https://img2.591.com.tw/house/2023/07/14/168932061953046101.jpg!510x400.jpg",
+  "group": "板橋",
+  "social": false,
+  "source": "板橋-可租補",
+  "firstSeen": "2026-12-04",
+  "lastSeen": "2026-12-04",
+  "priceHistory": [
+   {
+    "date": "2026-12-04",
+    "price": 29500
    }
   ]
  }
